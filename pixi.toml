@@ -1,0 +1,28 @@
+[workspace]
+name = "aethon-redis"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-aarch64", "linux-64", "osx-64"]
+
+[dependencies]
+python = ">=3.11"
+
+[pypi-dependencies]
+aethon-redis = { path = ".", editable = true }
+redis = "==7.4.0"
+
+[feature.dev.pypi-dependencies]
+pytest = "==9.0.3"
+pytest-asyncio = "==1.3.0"
+pytest-cov = "==7.1.0"
+ruff = "==0.15.12"
+pyright = "==1.1.409"
+fakeredis = {version = ">=2.0", extras = ["lua"]}
+
+[environments]
+dev = { features = ["dev"], solve-group = "default" }
+
+[tasks]
+test = "pytest tests/ -v --cov=aethon.redis --cov-report=term-missing"
+lint = "ruff check src/ tests/"
+lint-fix = "ruff check --fix src/ tests/"
+typecheck = "pyright src"
