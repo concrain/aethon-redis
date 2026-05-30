@@ -13,7 +13,7 @@ Redis client construction.
 ```toml
 # pixi.toml
 [pypi-dependencies]
-aethon-redis = "==1.0.0"
+aethon-redis = "==1.1.0"
 ```
 
 ---
@@ -68,10 +68,11 @@ flowchart TD
 |-----------|------|---------|-------------|
 | `url` | `str` | — | Redis connection URL |
 | `decode_responses` | `bool` | `False` | Decode all responses to `str` |
+| `socket_timeout` | `float` | `5.0` | Command timeout (seconds). Applied to `redis://` path. |
+| `socket_connect_timeout` | `float \| None` | `None` | Connection establishment timeout. `None` falls back to `socket_timeout`. |
 
-Sentinel socket timeout is hardcoded at `1.0 s` (connection + command). This is not
-configurable via the URL — override by constructing `Sentinel` directly if you need
-different timeouts.
+**Note:** `socket_timeout` and `socket_connect_timeout` apply to the `redis://` path only.
+Sentinel socket timeout is hardcoded at `1.0 s` — sentinel timeout support is planned.
 
 ---
 

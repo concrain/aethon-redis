@@ -29,7 +29,9 @@ def test_plain_redis_url():
     fake_client = MagicMock()
     with patch("aethon.redis.client.redis.from_url", return_value=fake_client) as mock_from_url:
         result = redis_from_url("redis://localhost:6379/0")
-    mock_from_url.assert_called_once_with("redis://localhost:6379/0", decode_responses=False)
+    mock_from_url.assert_called_once_with(
+        "redis://localhost:6379/0", decode_responses=False, socket_timeout=5.0
+    )
     assert result is fake_client
 
 
@@ -37,7 +39,9 @@ def test_plain_redis_url_decode_responses():
     fake_client = MagicMock()
     with patch("aethon.redis.client.redis.from_url", return_value=fake_client) as mock_from_url:
         result = redis_from_url("redis://localhost:6379/0", decode_responses=True)
-    mock_from_url.assert_called_once_with("redis://localhost:6379/0", decode_responses=True)
+    mock_from_url.assert_called_once_with(
+        "redis://localhost:6379/0", decode_responses=True, socket_timeout=5.0
+    )
     assert result is fake_client
 
 
@@ -162,7 +166,9 @@ def test_rediss_tls_falls_through_to_redis_from_url():
     fake_client = MagicMock()
     with patch("aethon.redis.client.redis.from_url", return_value=fake_client) as mock:
         result = redis_from_url("rediss://localhost:6380/0")
-    mock.assert_called_once_with("rediss://localhost:6380/0", decode_responses=False)
+    mock.assert_called_once_with(
+        "rediss://localhost:6380/0", decode_responses=False, socket_timeout=5.0
+    )
     assert result is fake_client
 
 
@@ -171,8 +177,69 @@ def test_unix_socket_falls_through_to_redis_from_url():
     fake_client = MagicMock()
     with patch("aethon.redis.client.redis.from_url", return_value=fake_client) as mock:
         result = redis_from_url("unix:///var/run/redis.sock?db=0")
-    mock.assert_called_once_with("unix:///var/run/redis.sock?db=0", decode_responses=False)
+    mock.assert_called_once_with(
+        "unix:///var/run/redis.sock?db=0", decode_responses=False, socket_timeout=5.0
+    )
     assert result is fake_client
+
+
+# ---------------------------------------------------------------------------
+# Story 5a — Timeout kwargs for plain redis:// path
+# ---------------------------------------------------------------------------
+
+
+def test_custom_socket_timeout():
+    """socket_timeout kwarg is forwarded to redis.from_url()."""
+    fake_client = MagicMock()
+    with patch("aethon.redis.client.redis.from_url", return_value=fake_client) as mock:
+        redis_from_url("redis://localhost:6379/0", socket_timeout=10.0)
+    mock.assert_called_once_with(
+        "redis://localhost:6379/0", decode_responses=False, socket_timeout=10.0
+    )
+
+
+def test_socket_connect_timeout_forwarded():
+    """socket_connect_timeout is forwarded when not None."""
+    fake_client = MagicMock()
+    with patch("aethon.redis.client.redis.from_url", return_value=fake_client) as mock:
+        redis_from_url(
+            "redis://localhost:6379/0", socket_timeout=10.0, socket_connect_timeout=1.0
+        )
+    mock.assert_called_once_with(
+        "redis://localhost:6379/0",
+        decode_responses=False,
+        socket_timeout=10.0,
+        socket_connect_timeout=1.0,
+    )
+
+
+def test_socket_connect_timeout_none_omitted():
+    """socket_connect_timeout=None is NOT passed to redis.from_url()."""
+    fake_client = MagicMock()
+    with patch("aethon.redis.client.redis.from_url", return_value=fake_client) as mock:
+        redis_from_url("redis://localhost:6379/0", socket_connect_timeout=None)
+    call_kwargs = mock.call_args[1]
+    assert "socket_connect_timeout" not in call_kwargs
+
+
+def test_sentinel_ignores_timeout_kwargs():
+    """Sentinel path ignores socket_timeout/socket_connect_timeout (pre-5b)."""
+    fake_master = MagicMock()
+    fake_sentinel = MagicMock()
+    fake_sentinel.master_for.return_value = fake_master
+
+    with patch("aethon.redis.client.Sentinel", return_value=fake_sentinel) as mock_cls:
+        redis_from_url(
+            "redis-sentinel://host:26379/mymaster",
+            socket_timeout=10.0,
+            socket_connect_timeout=1.0,
+        )
+
+    # Sentinel still uses hardcoded 1.0 — new kwargs silently ignored
+    mock_cls.assert_called_once_with([("host", 26379)], socket_timeout=1.0)
+    fake_sentinel.master_for.assert_called_once_with(
+        "mymaster", socket_timeout=1.0, db=0, decode_responses=False
+    )
 
 
 # AC5: None input — url: str signature, None not supported but if not url: catches it
