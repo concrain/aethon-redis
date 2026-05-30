@@ -18,20 +18,48 @@ logger = logging.getLogger(__name__)
 def redis_from_url(url: str, decode_responses: bool = False) -> Redis | None:
     """Return a Redis client from *url*, or ``None`` when *url* is empty.
 
-    Scheme support:
+    **Error contract:**
+
+    - **Returns ``None``** when *url* is empty (``""``).  This means
+      "Redis is intentionally disabled" — callers must handle gracefully.
+    - **Raises** for any non-empty URL that is malformed, unreachable, or
+      fails authentication.  Any non-empty URL either returns a
+      :class:`~redis.Redis` instance or raises — never ``None``.
+    - The sentinel path (``redis-sentinel://``) raises :class:`ValueError`
+      from this package's own URL parsing for invalid ``db`` query params
+      (e.g. ``?db=abc``) and malformed ``host:port`` values — not from
+      redis-py.
+
+    **Supported schemes:**
+
     - ``redis://``           — delegated to :func:`redis.from_url`.
+    - ``rediss://``          — TLS, delegated to :func:`redis.from_url`.
+    - ``unix://``            — Unix socket, delegated to :func:`redis.from_url`.
     - ``redis-sentinel://``  — constructs a :class:`~redis.sentinel.Sentinel`
                                and returns the master client.
+    - Any other scheme supported by :func:`redis.from_url` passes through.
+
+    **Connection lifecycle:** The returned client owns a connection pool
+    (``auto_close_connection_pool=True``).  For scoped usage, use as a
+    context manager (``with redis_from_url(...) as client:``).  For
+    long-lived singletons, call ``client.close()`` at shutdown.
 
     Args:
-        url:              Redis connection URL.
+        url:              Redis connection URL.  Must be ``str``.
+                          Passing ``None`` is not supported.
         decode_responses: When ``True`` all responses are decoded to ``str``.
 
     Returns:
         A :class:`~redis.Redis` client, or ``None`` when *url* is empty.
+
+    Raises:
+        ValueError: Malformed URL (bad scheme, invalid port, non-integer db).
+        redis.exceptions.ConnectionError: Valid URL but server unreachable.
+        redis.sentinel.MasterNotFoundError: Sentinel reachable but master
+            not found.
     """
     if not url:
-        logger.warning("redis_from_url: REDIS_URL is empty — Redis client not created")
+        logger.warning("redis_from_url: url is empty — Redis client not created")
         return None
 
     if url.startswith("redis-sentinel://"):

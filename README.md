@@ -80,8 +80,10 @@ different timeouts.
 | Scenario | Behaviour |
 |----------|-----------|
 | Empty URL | Returns `None`, logs `WARNING` — callers must handle `None` |
-| Invalid URL | `redis.from_url()` raises `redis.exceptions.ConnectionError` — not caught here |
+| Invalid URL (bad scheme, port) | `ValueError` — parsing failure, not caught here |
+| Unreachable server | `redis.exceptions.ConnectionError` — valid URL, server down |
 | Sentinel unreachable | `redis.sentinel.MasterNotFoundError` — not caught here |
+| Sentinel bad db/port | `ValueError` — from this package's own URL parsing |
 
 ---
 
