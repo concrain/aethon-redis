@@ -39,15 +39,19 @@ client = redis_from_url("")  # returns None
 
 ```mermaid
 flowchart TD
-    A([redis_from_url(url)]) --> B{url empty?}
+    A([redis_from_url]) --> B{url empty?}
     B -- yes --> C[log WARNING\nreturn None]
     B -- no --> D{scheme?}
     D -- redis-sentinel:// --> E[parse host, port,\nmaster_name, db]
-    E --> F[Sentinel(host:port)]
-    F --> G[sentinel.master_for(master_name)]
-    G --> H([Redis master client])
-    D -- redis:// --> I[redis.from_url(url)]
-    I --> H
+    E --> F[_build_sentinel_client]
+    F --> G{sentinel_socket_timeout\nset?}
+    G -- yes --> H[sentinel_kwargs =\nsentinel timeout]
+    G -- no --> I[sentinel_kwargs =\nsocket_timeout]
+    H --> J[Sentinel + master_for]
+    I --> J
+    J --> K([Redis master client])
+    D -- "redis:// / redss:// / unix://" --> L[redis.from_url\n+ socket_timeout\n+ socket_connect_timeout]
+    L --> K
 ```
 
 ---
@@ -68,11 +72,9 @@ flowchart TD
 |-----------|------|---------|-------------|
 | `url` | `str` | — | Redis connection URL |
 | `decode_responses` | `bool` | `False` | Decode all responses to `str` |
-| `socket_timeout` | `float` | `5.0` | Command timeout (seconds). Applied to `redis://` path. |
+| `socket_timeout` | `float` | `5.0` | Command timeout (seconds). |
 | `socket_connect_timeout` | `float \| None` | `None` | Connection establishment timeout. `None` falls back to `socket_timeout`. |
-
-**Note:** `socket_timeout` and `socket_connect_timeout` apply to the `redis://` path only.
-Sentinel socket timeout is hardcoded at `1.0 s` — sentinel timeout support is planned.
+| `sentinel_socket_timeout` | `float \| None` | `None` | Sentinel discovery timeout. `None` falls back to `socket_timeout`. Ignored for non-sentinel URLs. |
 
 ---
 

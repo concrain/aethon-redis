@@ -15,11 +15,41 @@ from redis.sentinel import Sentinel
 logger = logging.getLogger(__name__)
 
 
+def _build_sentinel_client(
+    host: str,
+    port: int,
+    master_name: str,
+    db: int,
+    decode_responses: bool,
+    socket_timeout: float,
+    socket_connect_timeout: float | None,
+    sentinel_socket_timeout: float | None,
+) -> Redis:
+    """Construct a Sentinel master client with decoupled timeouts."""
+    sentinel_to = sentinel_socket_timeout if sentinel_socket_timeout is not None else socket_timeout
+
+    sentinel_kw: dict = {"socket_timeout": sentinel_to}
+    if socket_connect_timeout is not None:
+        sentinel_kw["socket_connect_timeout"] = socket_connect_timeout
+
+    master_kw: dict = {"socket_timeout": socket_timeout}
+    if socket_connect_timeout is not None:
+        master_kw["socket_connect_timeout"] = socket_connect_timeout
+
+    sentinel = Sentinel(
+        [(host, port)],
+        sentinel_kwargs=sentinel_kw,
+        **master_kw,
+    )
+    return sentinel.master_for(master_name, db=db, decode_responses=decode_responses)
+
+
 def redis_from_url(
     url: str,
     decode_responses: bool = False,
     socket_timeout: float = 5.0,
     socket_connect_timeout: float | None = None,
+    sentinel_socket_timeout: float | None = None,
 ) -> Redis | None:
     """Return a Redis client from *url*, or ``None`` when *url* is empty.
 
@@ -59,21 +89,21 @@ def redis_from_url(
     - When ``socket_connect_timeout`` is ``None``, redis-py falls back
       to ``socket_timeout`` for connection establishment.  The manager
       use case (10 s command, 1 s connect) requires both params.
-
-    .. note::
-       ``socket_timeout`` and ``socket_connect_timeout`` are currently
-       ignored for ``redis-sentinel://`` URLs — the sentinel path uses
-       hardcoded 1.0 s.  Sentinel timeout support arrives in Story 5b.
+    - ``sentinel_socket_timeout`` controls sentinel discovery timeout
+      independently from master command timeout.  When ``None``, falls
+      back to ``socket_timeout``.  Silently ignored for non-sentinel URLs.
 
     Args:
         url:                    Redis connection URL.  Must be ``str``.
                                 Passing ``None`` is not supported.
         decode_responses:       When ``True`` all responses are decoded
                                 to ``str``.
-        socket_timeout:         Command timeout in seconds.  Applied to
-                                the ``redis://`` path only.
+        socket_timeout:         Command timeout in seconds.
         socket_connect_timeout: Connection establishment timeout.
                                 ``None`` falls back to *socket_timeout*.
+        sentinel_socket_timeout: Sentinel discovery timeout.  ``None``
+                                falls back to *socket_timeout*.  Ignored
+                                for non-sentinel URLs.
 
     Returns:
         A :class:`~redis.Redis` client, or ``None`` when *url* is empty.
@@ -88,17 +118,15 @@ def redis_from_url(
         logger.warning("redis_from_url: url is empty — Redis client not created")
         return None
 
-    # Sentinel path — socket_timeout/socket_connect_timeout intentionally
-    # ignored here until Story 5b adds sentinel_socket_timeout kwarg.
     if url.startswith("redis-sentinel://"):
         parsed = urllib.parse.urlparse(url)
         host = parsed.hostname or "localhost"
         port = parsed.port or 26379
         master_name = parsed.path.lstrip("/") or "mymaster"
         db = int(urllib.parse.parse_qs(parsed.query).get("db", ["0"])[0])
-        sentinel = Sentinel([(host, port)], socket_timeout=1.0)
-        return sentinel.master_for(
-            master_name, socket_timeout=1.0, db=db, decode_responses=decode_responses
+        return _build_sentinel_client(
+            host, port, master_name, db, decode_responses,
+            socket_timeout, socket_connect_timeout, sentinel_socket_timeout,
         )
 
     timeout_kwargs: dict = {"socket_timeout": socket_timeout}
