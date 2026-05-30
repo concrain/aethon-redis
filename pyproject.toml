@@ -4,20 +4,22 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aethon-redis"
-version = "1.0.0"
+version = "1.1.0"
 description = "Shared Redis client factory — handles redis:// and redis-sentinel:// schemes"
-requires-python = "==3.13.*"
+requires-python = ">=3.13,<4"
 dependencies = [
-    "redis>=5.0",
+    "redis>=7.0,<8",
 ]
 
 [tool.setuptools.packages.find]
 where = ["src"]
 namespaces = true
 
+[tool.setuptools.package-data]
+"aethon.redis" = ["py.typed"]
+
 [tool.ruff]
 line-length = 100
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-asyncio_mode = "auto"

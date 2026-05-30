@@ -13,7 +13,7 @@ Redis client construction.
 ```toml
 # pixi.toml
 [pypi-dependencies]
-aethon-redis = "==1.0.0"
+aethon-redis = "==1.1.0"
 ```
 
 ---
@@ -39,15 +39,19 @@ client = redis_from_url("")  # returns None
 
 ```mermaid
 flowchart TD
-    A([redis_from_url(url)]) --> B{url empty?}
+    A([redis_from_url]) --> B{url empty?}
     B -- yes --> C[log WARNING\nreturn None]
     B -- no --> D{scheme?}
     D -- redis-sentinel:// --> E[parse host, port,\nmaster_name, db]
-    E --> F[Sentinel(host:port)]
-    F --> G[sentinel.master_for(master_name)]
-    G --> H([Redis master client])
-    D -- redis:// --> I[redis.from_url(url)]
-    I --> H
+    E --> F[_build_sentinel_client]
+    F --> G{sentinel_socket_timeout\nset?}
+    G -- yes --> H[sentinel_kwargs =\nsentinel timeout]
+    G -- no --> I[sentinel_kwargs =\nsocket_timeout]
+    H --> J[Sentinel + master_for]
+    I --> J
+    J --> K([Redis master client])
+    D -- "redis:// / redss:// / unix://" --> L[redis.from_url\n+ socket_timeout\n+ socket_connect_timeout]
+    L --> K
 ```
 
 ---
@@ -68,10 +72,9 @@ flowchart TD
 |-----------|------|---------|-------------|
 | `url` | `str` | — | Redis connection URL |
 | `decode_responses` | `bool` | `False` | Decode all responses to `str` |
-
-Sentinel socket timeout is hardcoded at `1.0 s` (connection + command). This is not
-configurable via the URL — override by constructing `Sentinel` directly if you need
-different timeouts.
+| `socket_timeout` | `float` | `5.0` | Command timeout (seconds). |
+| `socket_connect_timeout` | `float \| None` | `None` | Connection establishment timeout. `None` falls back to `socket_timeout`. |
+| `sentinel_socket_timeout` | `float \| None` | `None` | Sentinel discovery timeout. `None` falls back to `socket_timeout`. Ignored for non-sentinel URLs. |
 
 ---
 
@@ -80,8 +83,30 @@ different timeouts.
 | Scenario | Behaviour |
 |----------|-----------|
 | Empty URL | Returns `None`, logs `WARNING` — callers must handle `None` |
-| Invalid URL | `redis.from_url()` raises `redis.exceptions.ConnectionError` — not caught here |
+| Invalid URL (bad scheme, port) | `ValueError` — parsing failure, not caught here |
+| Unreachable server | `redis.exceptions.ConnectionError` — valid URL, server down |
 | Sentinel unreachable | `redis.sentinel.MasterNotFoundError` — not caught here |
+| Sentinel bad db/port | `ValueError` — from this package's own URL parsing |
+
+---
+
+## Observability (OTel)
+
+redis-py 7.x ships built-in OpenTelemetry support (`redis.observability`):
+command metrics, connection pool utilization, and latency histograms.
+Activation is a global singleton — not per-client:
+
+```python
+from redis.observability import get_observability_instance, OTelConfig
+get_observability_instance().init(OTelConfig())
+```
+
+**This does not belong in `aethon-redis`.** The factory creates clients;
+it is uninvolved in observability wiring. Activation belongs in
+`aethon-otel-python` v2.0.0 `init_telemetry()` (ADR-062), which will
+initialize redis-py observability alongside tracer and logging setup.
+
+`aethon-redis` requires no API changes for OTel support.
 
 ---
 
