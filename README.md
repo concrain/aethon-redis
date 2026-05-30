@@ -1,10 +1,7 @@
 # aethon-redis
 
-Without this library, every service that touches Redis writes its own `redis.from_url()` call
-and silently breaks in production because `redis.from_url()` does not understand the
-`redis-sentinel://` scheme that the live stack uses. Five duplicate call sites existed before
-this package was extracted (DEV-207, §22 SSOT violation). This library is the single home for
-Redis client construction.
+Redis connection factory. One function, safe defaults, handles both plain Redis and
+Sentinel URLs. Tier 1 — every service that touches Redis imports this package.
 
 ---
 
@@ -23,14 +20,32 @@ aethon-redis = "==1.1.0"
 ```python
 from aethon.redis import redis_from_url
 
-# Plain redis://
+# Plain redis:// — safe 5.0s default timeout
 client = redis_from_url("redis://localhost:6379/0")
 
-# Sentinel (production)
-client = redis_from_url("redis-sentinel://sentinel-host:26379/mymaster?db=0")
+# Custom timeouts (manager use case: 10s command, 1s connect)
+client = redis_from_url(
+    "redis://localhost:6379/0",
+    socket_timeout=10.0,
+    socket_connect_timeout=1.0,
+)
+
+# Sentinel with decoupled discovery timeout
+client = redis_from_url(
+    "redis-sentinel://sentinel-host:26379/mymaster?db=0",
+    socket_timeout=10.0,
+    sentinel_socket_timeout=1.0,
+)
+
+# TLS
+client = redis_from_url("rediss://secure-host:6380/0")
 
 # Empty URL → None + WARNING logged (not a crash)
 client = redis_from_url("")  # returns None
+
+# Connection lifecycle — close when done
+with redis_from_url("redis://localhost:6379/0") as client:
+    client.set("key", "value")
 ```
 
 ---
@@ -49,8 +64,8 @@ flowchart TD
     G -- no --> I[sentinel_kwargs =\nsocket_timeout]
     H --> J[Sentinel + master_for]
     I --> J
-    J --> K([Redis master client])
-    D -- "redis:// / redss:// / unix://" --> L[redis.from_url\n+ socket_timeout\n+ socket_connect_timeout]
+    J --> K([Redis client])
+    D -- "redis:// / rediss:// / unix://" --> L[redis.from_url\n+ socket_timeout\n+ socket_connect_timeout]
     L --> K
 ```
 
@@ -61,6 +76,8 @@ flowchart TD
 | Scheme | Example | Behaviour |
 |--------|---------|-----------|
 | `redis://` | `redis://localhost:6379/0` | Delegated to `redis.from_url()` |
+| `rediss://` | `rediss://secure-host:6380/0` | TLS, delegated to `redis.from_url()` |
+| `unix://` | `unix:///var/run/redis.sock?db=0` | Unix socket, delegated to `redis.from_url()` |
 | `redis-sentinel://` | `redis-sentinel://host:26379/mymaster?db=0` | Constructs `Sentinel`, returns master client |
 | _(empty)_ | `""` | Logs `WARNING`, returns `None` |
 
@@ -70,23 +87,33 @@ flowchart TD
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
-| `url` | `str` | — | Redis connection URL |
+| `url` | `str` | — | Redis connection URL. Must be `str` — `None` is not supported. |
 | `decode_responses` | `bool` | `False` | Decode all responses to `str` |
-| `socket_timeout` | `float` | `5.0` | Command timeout (seconds). |
+| `socket_timeout` | `float` | `5.0` | Command timeout (seconds). Without this, redis-py blocks forever on server failure. |
 | `socket_connect_timeout` | `float \| None` | `None` | Connection establishment timeout. `None` falls back to `socket_timeout`. |
 | `sentinel_socket_timeout` | `float \| None` | `None` | Sentinel discovery timeout. `None` falls back to `socket_timeout`. Ignored for non-sentinel URLs. |
+
+**Timeout notes:**
+- `socket_connect_timeout=None` falls back to `socket_timeout` in redis-py. Passing only
+  `socket_timeout=10.0` silently sets both command and connect timeout to 10.0.
+- Sync timeouts above 2.0s risk freezing an async event loop.
+- Callers needing blocking sockets (no timeout) must use `redis.from_url()` directly — the
+  factory's job is to be safe by default.
 
 ---
 
 ## Error handling
 
-| Scenario | Behaviour |
-|----------|-----------|
+| Scenario | Returns / Raises |
+|----------|-----------------|
 | Empty URL | Returns `None`, logs `WARNING` — callers must handle `None` |
-| Invalid URL (bad scheme, port) | `ValueError` — parsing failure, not caught here |
+| Invalid URL (bad scheme, port) | `ValueError` — parsing failure |
 | Unreachable server | `redis.exceptions.ConnectionError` — valid URL, server down |
-| Sentinel unreachable | `redis.sentinel.MasterNotFoundError` — not caught here |
+| Sentinel unreachable | `redis.sentinel.MasterNotFoundError` |
 | Sentinel bad db/port | `ValueError` — from this package's own URL parsing |
+
+**Contract:** `None` = Redis intentionally disabled. Exception = misconfigured or unreachable.
+Any non-empty URL either returns a `Redis` instance or raises — never `None`.
 
 ---
 
@@ -101,12 +128,9 @@ from redis.observability import get_observability_instance, OTelConfig
 get_observability_instance().init(OTelConfig())
 ```
 
-**This does not belong in `aethon-redis`.** The factory creates clients;
-it is uninvolved in observability wiring. Activation belongs in
-`aethon-otel-python` v2.0.0 `init_telemetry()` (ADR-062), which will
-initialize redis-py observability alongside tracer and logging setup.
-
-`aethon-redis` requires no API changes for OTel support.
+This does not belong in `aethon-redis`. The factory creates clients; it is uninvolved
+in observability wiring. Activation belongs in `aethon-otel-python` v2.0.0
+`init_telemetry()` (ADR-062).
 
 ---
 
