@@ -5,6 +5,21 @@ Sentinel URLs. Tier 1 — every service that touches Redis imports this package.
 
 ---
 
+## Local development
+
+```bash
+git clone https://gitlab.com/concrain-system/aethon/infra/api/redis.git
+cd redis
+pixi install -e dev
+pixi run -e dev test       # 28 tests, 100% coverage
+pixi run -e dev lint       # ruff
+pixi run -e dev typecheck  # pyright
+```
+
+No sibling repos required. No running Redis required — tests use `fakeredis.TcpFakeServer`.
+
+---
+
 ## Install
 
 ```toml
