@@ -1010,7 +1010,7 @@ packages:
   name: aethon-redis
   requires_dist:
   - redis>=7.0,<8
-  requires_python: '>=3.13,<4'
+  requires_python: ==3.13.*
 - pypi: https://files.pythonhosted.org/packages/16/6b/330d8ebae582b30c2959a1ef4c3bc344ebde48c2ff0c3f113c4710735e11/pyright-1.1.409-py3-none-any.whl
   name: pyright
   version: 1.1.409
