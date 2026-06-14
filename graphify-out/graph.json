@@ -1,0 +1,2626 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "test_redis_from_url.py",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L1",
+      "id": "tests_test_redis_from_url_py",
+      "community": 3,
+      "norm_label": "test_redis_from_url.py"
+    },
+    {
+      "label": "test_empty_url_returns_none()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L16",
+      "id": "tests_test_redis_from_url_test_empty_url_returns_none",
+      "community": 3,
+      "norm_label": "test_empty_url_returns_none()"
+    },
+    {
+      "label": "test_plain_redis_url()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L28",
+      "id": "tests_test_redis_from_url_test_plain_redis_url",
+      "community": 3,
+      "norm_label": "test_plain_redis_url()"
+    },
+    {
+      "label": "test_plain_redis_url_decode_responses()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L38",
+      "id": "tests_test_redis_from_url_test_plain_redis_url_decode_responses",
+      "community": 3,
+      "norm_label": "test_plain_redis_url_decode_responses()"
+    },
+    {
+      "label": "test_sentinel_url_returns_master_client()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L53",
+      "id": "tests_test_redis_from_url_test_sentinel_url_returns_master_client",
+      "community": 17,
+      "norm_label": "test_sentinel_url_returns_master_client()"
+    },
+    {
+      "label": "test_sentinel_url_with_db_query_param()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L70",
+      "id": "tests_test_redis_from_url_test_sentinel_url_with_db_query_param",
+      "community": 15,
+      "norm_label": "test_sentinel_url_with_db_query_param()"
+    },
+    {
+      "label": "test_sentinel_url_decode_responses()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L84",
+      "id": "tests_test_redis_from_url_test_sentinel_url_decode_responses",
+      "community": 3,
+      "norm_label": "test_sentinel_url_decode_responses()"
+    },
+    {
+      "label": "test_malformed_url_raises_valueerror()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L106",
+      "id": "tests_test_redis_from_url_test_malformed_url_raises_valueerror",
+      "community": 5,
+      "norm_label": "test_malformed_url_raises_valueerror()"
+    },
+    {
+      "label": "test_garbage_url_raises()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L111",
+      "id": "tests_test_redis_from_url_test_garbage_url_raises",
+      "community": 5,
+      "norm_label": "test_garbage_url_raises()"
+    },
+    {
+      "label": "test_sentinel_bad_db_raises_valueerror()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L117",
+      "id": "tests_test_redis_from_url_test_sentinel_bad_db_raises_valueerror",
+      "community": 10,
+      "norm_label": "test_sentinel_bad_db_raises_valueerror()"
+    },
+    {
+      "label": "test_sentinel_bad_port_raises_valueerror()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L123",
+      "id": "tests_test_redis_from_url_test_sentinel_bad_port_raises_valueerror",
+      "community": 21,
+      "norm_label": "test_sentinel_bad_port_raises_valueerror()"
+    },
+    {
+      "label": "test_sentinel_slash_in_master_name()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L129",
+      "id": "tests_test_redis_from_url_test_sentinel_slash_in_master_name",
+      "community": 23,
+      "norm_label": "test_sentinel_slash_in_master_name()"
+    },
+    {
+      "label": "test_sentinel_credentials_silently_discarded()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L148",
+      "id": "tests_test_redis_from_url_test_sentinel_credentials_silently_discarded",
+      "community": 13,
+      "norm_label": "test_sentinel_credentials_silently_discarded()"
+    },
+    {
+      "label": "test_rediss_tls_falls_through_to_redis_from_url()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L164",
+      "id": "tests_test_redis_from_url_test_rediss_tls_falls_through_to_redis_from_url",
+      "community": 12,
+      "norm_label": "test_rediss_tls_falls_through_to_redis_from_url()"
+    },
+    {
+      "label": "test_unix_socket_falls_through_to_redis_from_url()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L175",
+      "id": "tests_test_redis_from_url_test_unix_socket_falls_through_to_redis_from_url",
+      "community": 16,
+      "norm_label": "test_unix_socket_falls_through_to_redis_from_url()"
+    },
+    {
+      "label": "test_custom_socket_timeout()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L191",
+      "id": "tests_test_redis_from_url_test_custom_socket_timeout",
+      "community": 14,
+      "norm_label": "test_custom_socket_timeout()"
+    },
+    {
+      "label": "test_socket_connect_timeout_forwarded()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L201",
+      "id": "tests_test_redis_from_url_test_socket_connect_timeout_forwarded",
+      "community": 18,
+      "norm_label": "test_socket_connect_timeout_forwarded()"
+    },
+    {
+      "label": "test_socket_connect_timeout_none_omitted()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L216",
+      "id": "tests_test_redis_from_url_test_socket_connect_timeout_none_omitted",
+      "community": 19,
+      "norm_label": "test_socket_connect_timeout_none_omitted()"
+    },
+    {
+      "label": "test_sentinel_default_timeout()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L230",
+      "id": "tests_test_redis_from_url_test_sentinel_default_timeout",
+      "community": 5,
+      "norm_label": "test_sentinel_default_timeout()"
+    },
+    {
+      "label": "test_sentinel_decoupled_timeouts()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L243",
+      "id": "tests_test_redis_from_url_test_sentinel_decoupled_timeouts",
+      "community": 22,
+      "norm_label": "test_sentinel_decoupled_timeouts()"
+    },
+    {
+      "label": "test_sentinel_connect_timeout_in_both()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L260",
+      "id": "tests_test_redis_from_url_test_sentinel_connect_timeout_in_both",
+      "community": 20,
+      "norm_label": "test_sentinel_connect_timeout_in_both()"
+    },
+    {
+      "label": "test_sentinel_socket_timeout_ignored_for_plain_redis()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L280",
+      "id": "tests_test_redis_from_url_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "community": 11,
+      "norm_label": "test_sentinel_socket_timeout_ignored_for_plain_redis()"
+    },
+    {
+      "label": "test_none_url_returns_none()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L293",
+      "id": "tests_test_redis_from_url_test_none_url_returns_none",
+      "community": 9,
+      "norm_label": "test_none_url_returns_none()"
+    },
+    {
+      "label": "Unit tests for aethon.redis.redis_from_url.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L1",
+      "id": "tests_test_redis_from_url_rationale_1",
+      "community": 3,
+      "norm_label": "unit tests for aethon.redis.redis_from_url."
+    },
+    {
+      "label": "Sentinel URL returns the master_for() result.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L54",
+      "id": "tests_test_redis_from_url_rationale_54",
+      "community": 17,
+      "norm_label": "sentinel url returns the master_for() result."
+    },
+    {
+      "label": "?db=N is parsed and forwarded to master_for().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L71",
+      "id": "tests_test_redis_from_url_rationale_71",
+      "community": 15,
+      "norm_label": "?db=n is parsed and forwarded to master_for()."
+    },
+    {
+      "label": "decode_responses is forwarded to master_for().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L85",
+      "id": "tests_test_redis_from_url_rationale_85",
+      "community": 3,
+      "norm_label": "decode_responses is forwarded to master_for()."
+    },
+    {
+      "label": "?db=abc \u2192 ValueError from int() conversion.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L118",
+      "id": "tests_test_redis_from_url_rationale_118",
+      "community": 10,
+      "norm_label": "?db=abc \u2192 valueerror from int() conversion."
+    },
+    {
+      "label": "host:badport \u2192 ValueError from urllib.parse.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L124",
+      "id": "tests_test_redis_from_url_rationale_124",
+      "community": 21,
+      "norm_label": "host:badport \u2192 valueerror from urllib.parse."
+    },
+    {
+      "label": "/my/master \u2192 lstrip('/') produces 'my/master' with slash.      Current behavior:",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L130",
+      "id": "tests_test_redis_from_url_rationale_130",
+      "community": 23,
+      "norm_label": "/my/master \u2192 lstrip('/') produces 'my/master' with slash.      current behavior:"
+    },
+    {
+      "label": "user:pass@ in sentinel URL is parsed but never forwarded.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L149",
+      "id": "tests_test_redis_from_url_rationale_149",
+      "community": 13,
+      "norm_label": "user:pass@ in sentinel url is parsed but never forwarded."
+    },
+    {
+      "label": "redss:// is not filtered \u2014 passes through to redis.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L165",
+      "id": "tests_test_redis_from_url_rationale_165",
+      "community": 12,
+      "norm_label": "redss:// is not filtered \u2014 passes through to redis.from_url()."
+    },
+    {
+      "label": "unix:// is not filtered \u2014 passes through to redis.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L176",
+      "id": "tests_test_redis_from_url_rationale_176",
+      "community": 16,
+      "norm_label": "unix:// is not filtered \u2014 passes through to redis.from_url()."
+    },
+    {
+      "label": "socket_timeout kwarg is forwarded to redis.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L192",
+      "id": "tests_test_redis_from_url_rationale_192",
+      "community": 14,
+      "norm_label": "socket_timeout kwarg is forwarded to redis.from_url()."
+    },
+    {
+      "label": "socket_connect_timeout is forwarded when not None.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L202",
+      "id": "tests_test_redis_from_url_rationale_202",
+      "community": 18,
+      "norm_label": "socket_connect_timeout is forwarded when not none."
+    },
+    {
+      "label": "socket_connect_timeout=None is NOT passed to redis.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L217",
+      "id": "tests_test_redis_from_url_rationale_217",
+      "community": 19,
+      "norm_label": "socket_connect_timeout=none is not passed to redis.from_url()."
+    },
+    {
+      "label": "Sentinel uses socket_timeout default (5.0) for both discovery and master.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L231",
+      "id": "tests_test_redis_from_url_rationale_231",
+      "community": 5,
+      "norm_label": "sentinel uses socket_timeout default (5.0) for both discovery and master."
+    },
+    {
+      "label": "sentinel_socket_timeout decouples discovery from master timeout.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L244",
+      "id": "tests_test_redis_from_url_rationale_244",
+      "community": 22,
+      "norm_label": "sentinel_socket_timeout decouples discovery from master timeout."
+    },
+    {
+      "label": "socket_connect_timeout appears in sentinel_kwargs and master kwargs.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L261",
+      "id": "tests_test_redis_from_url_rationale_261",
+      "community": 20,
+      "norm_label": "socket_connect_timeout appears in sentinel_kwargs and master kwargs."
+    },
+    {
+      "label": "sentinel_socket_timeout is silently ignored for redis:// URLs.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L281",
+      "id": "tests_test_redis_from_url_rationale_281",
+      "community": 11,
+      "norm_label": "sentinel_socket_timeout is silently ignored for redis:// urls."
+    },
+    {
+      "label": "None is caught by 'if not url:' but is not a supported input.      Gate 1 decisi",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L294",
+      "id": "tests_test_redis_from_url_rationale_294",
+      "community": 9,
+      "norm_label": "none is caught by 'if not url:' but is not a supported input.      gate 1 decisi"
+    },
+    {
+      "label": "conftest.py",
+      "file_type": "code",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "id": "tests_conftest_py",
+      "community": 6,
+      "norm_label": "conftest.py"
+    },
+    {
+      "label": "fake_redis_server()",
+      "file_type": "code",
+      "source_file": "tests/conftest.py",
+      "source_location": "L10",
+      "id": "tests_conftest_fake_redis_server",
+      "community": 6,
+      "norm_label": "fake_redis_server()"
+    },
+    {
+      "label": "fake_redis_url()",
+      "file_type": "code",
+      "source_file": "tests/conftest.py",
+      "source_location": "L24",
+      "id": "tests_conftest_fake_redis_url",
+      "community": 6,
+      "norm_label": "fake_redis_url()"
+    },
+    {
+      "label": "Shared fixtures for aethon-redis tests.",
+      "file_type": "rationale",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "id": "tests_conftest_rationale_1",
+      "community": 6,
+      "norm_label": "shared fixtures for aethon-redis tests."
+    },
+    {
+      "label": "Session-scoped TcpFakeServer bound to an auto-assigned port.      Yields the ser",
+      "file_type": "rationale",
+      "source_file": "tests/conftest.py",
+      "source_location": "L11",
+      "id": "tests_conftest_rationale_11",
+      "community": 6,
+      "norm_label": "session-scoped tcpfakeserver bound to an auto-assigned port.      yields the ser"
+    },
+    {
+      "label": "Redis URL pointing at the session-scoped TcpFakeServer.",
+      "file_type": "rationale",
+      "source_file": "tests/conftest.py",
+      "source_location": "L25",
+      "id": "tests_conftest_rationale_25",
+      "community": 6,
+      "norm_label": "redis url pointing at the session-scoped tcpfakeserver."
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "tests/__init__.py",
+      "source_location": "L1",
+      "id": "tests_init_py",
+      "community": 8,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "test_integration.py",
+      "file_type": "code",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L1",
+      "id": "tests_test_integration_py",
+      "community": 2,
+      "norm_label": "test_integration.py"
+    },
+    {
+      "label": "test_construction_returns_redis_client()",
+      "file_type": "code",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L21",
+      "id": "tests_test_integration_test_construction_returns_redis_client",
+      "community": 2,
+      "norm_label": "test_construction_returns_redis_client()"
+    },
+    {
+      "label": "test_set_get_round_trip()",
+      "file_type": "code",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L33",
+      "id": "tests_test_integration_test_set_get_round_trip",
+      "community": 2,
+      "norm_label": "test_set_get_round_trip()"
+    },
+    {
+      "label": "test_decode_responses_round_trip()",
+      "file_type": "code",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L41",
+      "id": "tests_test_integration_test_decode_responses_round_trip",
+      "community": 2,
+      "norm_label": "test_decode_responses_round_trip()"
+    },
+    {
+      "label": "test_custom_timeout_round_trip()",
+      "file_type": "code",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L51",
+      "id": "tests_test_integration_test_custom_timeout_round_trip",
+      "community": 2,
+      "norm_label": "test_custom_timeout_round_trip()"
+    },
+    {
+      "label": "test_server_shutdown_raises_connection_error()",
+      "file_type": "code",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L65",
+      "id": "tests_test_integration_test_server_shutdown_raises_connection_error",
+      "community": 2,
+      "norm_label": "test_server_shutdown_raises_connection_error()"
+    },
+    {
+      "label": "test_empty_url_returns_none_integration()",
+      "file_type": "code",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L98",
+      "id": "tests_test_integration_test_empty_url_returns_none_integration",
+      "community": 2,
+      "norm_label": "test_empty_url_returns_none_integration()"
+    },
+    {
+      "label": "Integration tests for aethon.redis \u2014 real TCP via TcpFakeServer.  These tests ex",
+      "file_type": "rationale",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L1",
+      "id": "tests_test_integration_rationale_1",
+      "community": 2,
+      "norm_label": "integration tests for aethon.redis \u2014 real tcp via tcpfakeserver.  these tests ex"
+    },
+    {
+      "label": "redis_from_url returns a Redis instance (redis-py connects lazily).",
+      "file_type": "rationale",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L22",
+      "id": "tests_test_integration_rationale_22",
+      "community": 2,
+      "norm_label": "redis_from_url returns a redis instance (redis-py connects lazily)."
+    },
+    {
+      "label": "Set and get a key through the factory-created client.",
+      "file_type": "rationale",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L34",
+      "id": "tests_test_integration_rationale_34",
+      "community": 2,
+      "norm_label": "set and get a key through the factory-created client."
+    },
+    {
+      "label": "decode_responses=True returns str, not bytes.",
+      "file_type": "rationale",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L42",
+      "id": "tests_test_integration_rationale_42",
+      "community": 2,
+      "norm_label": "decode_responses=true returns str, not bytes."
+    },
+    {
+      "label": "Custom socket_timeout works for normal operations.",
+      "file_type": "rationale",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L52",
+      "id": "tests_test_integration_rationale_52",
+      "community": 2,
+      "norm_label": "custom socket_timeout works for normal operations."
+    },
+    {
+      "label": "After server shutdown, client raises ConnectionError (not hang).      Uses a ded",
+      "file_type": "rationale",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L66",
+      "id": "tests_test_integration_rationale_66",
+      "community": 2,
+      "norm_label": "after server shutdown, client raises connectionerror (not hang).      uses a ded"
+    },
+    {
+      "label": "Empty URL returns None without contacting any server.",
+      "file_type": "rationale",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L99",
+      "id": "tests_test_integration_rationale_99",
+      "community": 2,
+      "norm_label": "empty url returns none without contacting any server."
+    },
+    {
+      "label": "coverage_html_cb_dd2e7eb5.js",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L1",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "community": 0,
+      "norm_label": "coverage_html_cb_dd2e7eb5.js"
+    },
+    {
+      "label": "debounce()",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L11",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_debounce",
+      "community": 0,
+      "norm_label": "debounce()"
+    },
+    {
+      "label": "checkVisible()",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L21",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_checkvisible",
+      "community": 0,
+      "norm_label": "checkvisible()"
+    },
+    {
+      "label": "on_click()",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L28",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_on_click",
+      "community": 0,
+      "norm_label": "on_click()"
+    },
+    {
+      "label": "getCellValue()",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L36",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_getcellvalue",
+      "community": 0,
+      "norm_label": "getcellvalue()"
+    },
+    {
+      "label": "rowComparator()",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L50",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_rowcomparator",
+      "community": 0,
+      "norm_label": "rowcomparator()"
+    },
+    {
+      "label": "sortColumn()",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L59",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_sortcolumn",
+      "community": 0,
+      "norm_label": "sortcolumn()"
+    },
+    {
+      "label": "saved_filter_value",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L129",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_saved_filter_value",
+      "community": 0,
+      "norm_label": "saved_filter_value"
+    },
+    {
+      "label": "saved_hide100_value",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L133",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_saved_hide100_value",
+      "community": 0,
+      "norm_label": "saved_hide100_value"
+    },
+    {
+      "label": "table",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L139",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_table",
+      "community": 0,
+      "norm_label": "table"
+    },
+    {
+      "label": "table_body_rows",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L140",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_table_body_rows",
+      "community": 0,
+      "norm_label": "table_body_rows"
+    },
+    {
+      "label": "no_rows",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L141",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_no_rows",
+      "community": 0,
+      "norm_label": "no_rows"
+    },
+    {
+      "label": "ratio_columns",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L144",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_ratio_columns",
+      "community": 0,
+      "norm_label": "ratio_columns"
+    },
+    {
+      "label": "totals",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L149",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_totals",
+      "community": 0,
+      "norm_label": "totals"
+    },
+    {
+      "label": "[numer, denom]",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L180",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_numer_denom",
+      "community": 0,
+      "norm_label": "[numer, denom]"
+    },
+    {
+      "label": "match",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L236",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_match",
+      "community": 0,
+      "norm_label": "match"
+    },
+    {
+      "label": "stored_list",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L270",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_stored_list",
+      "community": 0,
+      "norm_label": "stored_list"
+    },
+    {
+      "label": "sorted_by_region",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L275",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_sorted_by_region",
+      "community": 0,
+      "norm_label": "sorted_by_region"
+    },
+    {
+      "label": "btn",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L375",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_btn",
+      "community": 0,
+      "norm_label": "btn"
+    },
+    {
+      "label": "helpCheck",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L437",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_helpcheck",
+      "community": 0,
+      "norm_label": "helpcheck"
+    },
+    {
+      "label": "begin",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L530",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_begin",
+      "community": 0,
+      "norm_label": "begin"
+    },
+    {
+      "label": "end",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L531",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_end",
+      "community": 0,
+      "norm_label": "end"
+    },
+    {
+      "label": "element",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L632",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_element",
+      "community": 0,
+      "norm_label": "element"
+    },
+    {
+      "label": "temp_scroll_marker",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L650",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_temp_scroll_marker",
+      "community": 0,
+      "norm_label": "temp_scroll_marker"
+    },
+    {
+      "label": "line_height",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L658",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_line_height",
+      "community": 0,
+      "norm_label": "line_height"
+    },
+    {
+      "label": "scroll_marker",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L662",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_scroll_marker",
+      "community": 0,
+      "norm_label": "scroll_marker"
+    },
+    {
+      "label": "line_top",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L667",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_line_top",
+      "community": 0,
+      "norm_label": "line_top"
+    },
+    {
+      "label": "line_number",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L668",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_line_number",
+      "community": 0,
+      "norm_label": "line_number"
+    },
+    {
+      "label": "header",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L693",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_header",
+      "community": 0,
+      "norm_label": "header"
+    },
+    {
+      "label": "updateHeader()",
+      "file_type": "code",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L699",
+      "id": "htmlcov_coverage_html_cb_dd2e7eb5_updateheader",
+      "community": 0,
+      "norm_label": "updateheader()"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/__init__.py",
+      "source_location": "L1",
+      "id": "src_aethon_init_py",
+      "community": 24,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "client.py",
+      "file_type": "code",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L1",
+      "id": "src_aethon_redis_client_py",
+      "community": 7,
+      "norm_label": "client.py"
+    },
+    {
+      "label": "_build_sentinel_client()",
+      "file_type": "code",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L18",
+      "id": "redis_client_build_sentinel_client",
+      "community": 7,
+      "norm_label": "_build_sentinel_client()"
+    },
+    {
+      "label": "redis_from_url()",
+      "file_type": "code",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L47",
+      "id": "redis_client_redis_from_url",
+      "community": 5,
+      "norm_label": "redis_from_url()"
+    },
+    {
+      "label": "Redis client factory \u2014 handles redis:// and redis-sentinel:// schemes.  redis-se",
+      "file_type": "rationale",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L1",
+      "id": "redis_client_rationale_1",
+      "community": 7,
+      "norm_label": "redis client factory \u2014 handles redis:// and redis-sentinel:// schemes.  redis-se"
+    },
+    {
+      "label": "Construct a Sentinel master client with decoupled timeouts.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L28",
+      "id": "redis_client_rationale_28",
+      "community": 7,
+      "norm_label": "construct a sentinel master client with decoupled timeouts."
+    },
+    {
+      "label": "Return a Redis client from *url*, or ``None`` when *url* is empty.      **Error",
+      "file_type": "rationale",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L54",
+      "id": "redis_client_rationale_54",
+      "community": 5,
+      "norm_label": "return a redis client from *url*, or ``none`` when *url* is empty.      **error"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "src/aethon/redis/__init__.py",
+      "source_location": "L1",
+      "id": "src_aethon_redis_init_py",
+      "community": 8,
+      "norm_label": "__init__.py"
+    },
+    {
+      "label": "aethon-redis \u2014 shared Redis client factory.  Exports:     redis_from_url: Return",
+      "file_type": "rationale",
+      "source_file": "src/aethon/redis/__init__.py",
+      "source_location": "L1",
+      "id": "redis_init_rationale_1",
+      "community": 8,
+      "norm_label": "aethon-redis \u2014 shared redis client factory.  exports:     redis_from_url: return"
+    },
+    {
+      "label": "CHANGELOG.md",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "id": "changelog_md",
+      "community": 4,
+      "norm_label": "changelog.md"
+    },
+    {
+      "label": "Changelog",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "id": "redis_changelog_changelog",
+      "community": 4,
+      "norm_label": "changelog"
+    },
+    {
+      "label": "[1.1.0] \u2014 2026-05-30",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L3",
+      "id": "redis_changelog_1_1_0_2026_05_30",
+      "community": 4,
+      "norm_label": "[1.1.0] \u2014 2026-05-30"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "id": "redis_changelog_added",
+      "community": 4,
+      "norm_label": "added"
+    },
+    {
+      "label": "Changed",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L13",
+      "id": "redis_changelog_changed",
+      "community": 4,
+      "norm_label": "changed"
+    },
+    {
+      "label": "[1.0.0] \u2014 2026-05-10",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L18",
+      "id": "redis_changelog_1_0_0_2026_05_10",
+      "community": 4,
+      "norm_label": "[1.0.0] \u2014 2026-05-10"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L20",
+      "id": "redis_changelog_added_20",
+      "community": 4,
+      "norm_label": "added"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 1,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "aethon-redis",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "redis_readme_aethon_redis",
+      "community": 1,
+      "norm_label": "aethon-redis"
+    },
+    {
+      "label": "Local development",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L8",
+      "id": "redis_readme_local_development",
+      "community": 1,
+      "norm_label": "local development"
+    },
+    {
+      "label": "code:bash (git clone https://gitlab.com/concrain-system/aethon/infra/ap)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L10",
+      "id": "redis_readme_codeblock_1",
+      "community": 1,
+      "norm_label": "code:bash (git clone https://gitlab.com/concrain-system/aethon/infra/ap)"
+    },
+    {
+      "label": "Install",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L23",
+      "id": "redis_readme_install",
+      "community": 1,
+      "norm_label": "install"
+    },
+    {
+      "label": "code:toml (# pixi.toml)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L25",
+      "id": "redis_readme_codeblock_2",
+      "community": 1,
+      "norm_label": "code:toml (# pixi.toml)"
+    },
+    {
+      "label": "Usage",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L33",
+      "id": "redis_readme_usage",
+      "community": 1,
+      "norm_label": "usage"
+    },
+    {
+      "label": "code:python (from aethon.redis import redis_from_url)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L35",
+      "id": "redis_readme_codeblock_3",
+      "community": 1,
+      "norm_label": "code:python (from aethon.redis import redis_from_url)"
+    },
+    {
+      "label": "How it works",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "id": "redis_readme_how_it_works",
+      "community": 1,
+      "norm_label": "how it works"
+    },
+    {
+      "label": "code:mermaid (flowchart TD)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L70",
+      "id": "redis_readme_codeblock_4",
+      "community": 1,
+      "norm_label": "code:mermaid (flowchart td)"
+    },
+    {
+      "label": "URL schemes",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "id": "redis_readme_url_schemes",
+      "community": 1,
+      "norm_label": "url schemes"
+    },
+    {
+      "label": "Configuration",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L101",
+      "id": "redis_readme_configuration",
+      "community": 1,
+      "norm_label": "configuration"
+    },
+    {
+      "label": "Error handling",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L120",
+      "id": "redis_readme_error_handling",
+      "community": 1,
+      "norm_label": "error handling"
+    },
+    {
+      "label": "Observability (OTel)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L135",
+      "id": "redis_readme_observability_otel",
+      "community": 1,
+      "norm_label": "observability (otel)"
+    },
+    {
+      "label": "code:python (from redis.observability import get_observability_instance, )",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L141",
+      "id": "redis_readme_codeblock_5",
+      "community": 1,
+      "norm_label": "code:python (from redis.observability import get_observability_instance, )"
+    },
+    {
+      "label": "Knowledge graph",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L152",
+      "id": "redis_readme_knowledge_graph",
+      "community": 1,
+      "norm_label": "knowledge graph"
+    },
+    {
+      "label": "References",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L161",
+      "id": "redis_readme_references",
+      "community": 1,
+      "norm_label": "references"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_empty_url_returns_none",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_plain_redis_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_plain_redis_url_decode_responses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_url_returns_master_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_url_with_db_query_param",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_url_decode_responses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L106",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_malformed_url_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L111",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_garbage_url_raises",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L117",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_bad_db_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_bad_port_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_slash_in_master_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L148",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_credentials_silently_discarded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_rediss_tls_falls_through_to_redis_from_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_unix_socket_falls_through_to_redis_from_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L191",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_custom_socket_timeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L201",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_socket_connect_timeout_forwarded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L216",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_socket_connect_timeout_none_omitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L230",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_default_timeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L243",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_decoupled_timeouts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L260",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_connect_timeout_in_both",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L280",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L293",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_test_none_url_returns_none",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_py",
+      "target": "tests_test_redis_from_url_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_empty_url_returns_none",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_plain_redis_url",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_plain_redis_url_decode_responses",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_url_returns_master_client",
+      "target": "tests_test_redis_from_url_rationale_54",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_url_returns_master_client",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L71",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_url_with_db_query_param",
+      "target": "tests_test_redis_from_url_rationale_71",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_url_with_db_query_param",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L85",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_url_decode_responses",
+      "target": "tests_test_redis_from_url_rationale_85",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_url_decode_responses",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_malformed_url_raises_valueerror",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_garbage_url_raises",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_bad_db_raises_valueerror",
+      "target": "tests_test_redis_from_url_rationale_118",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_bad_db_raises_valueerror",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_bad_port_raises_valueerror",
+      "target": "tests_test_redis_from_url_rationale_124",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L126",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_bad_port_raises_valueerror",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_slash_in_master_name",
+      "target": "tests_test_redis_from_url_rationale_130",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_slash_in_master_name",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_credentials_silently_discarded",
+      "target": "tests_test_redis_from_url_rationale_149",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L155",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_credentials_silently_discarded",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L165",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_rediss_tls_falls_through_to_redis_from_url",
+      "target": "tests_test_redis_from_url_rationale_165",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L168",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_rediss_tls_falls_through_to_redis_from_url",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L176",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_unix_socket_falls_through_to_redis_from_url",
+      "target": "tests_test_redis_from_url_rationale_176",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_unix_socket_falls_through_to_redis_from_url",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L192",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_custom_socket_timeout",
+      "target": "tests_test_redis_from_url_rationale_192",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L195",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_custom_socket_timeout",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_socket_connect_timeout_forwarded",
+      "target": "tests_test_redis_from_url_rationale_202",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L205",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_socket_connect_timeout_forwarded",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L217",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_socket_connect_timeout_none_omitted",
+      "target": "tests_test_redis_from_url_rationale_217",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_socket_connect_timeout_none_omitted",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L231",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_default_timeout",
+      "target": "tests_test_redis_from_url_rationale_231",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L236",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_default_timeout",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L244",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_decoupled_timeouts",
+      "target": "tests_test_redis_from_url_rationale_244",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L249",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_decoupled_timeouts",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L261",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_connect_timeout_in_both",
+      "target": "tests_test_redis_from_url_rationale_261",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L266",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_connect_timeout_in_both",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L281",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "target": "tests_test_redis_from_url_rationale_281",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L284",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L294",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_none_url_returns_none",
+      "target": "tests_test_redis_from_url_rationale_294",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url.py",
+      "source_location": "L300",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_test_none_url_returns_none",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_conftest_py",
+      "target": "tests_conftest_fake_redis_server",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tests_conftest_py",
+      "target": "tests_conftest_fake_redis_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_conftest_py",
+      "target": "tests_conftest_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tests_conftest_fake_redis_server",
+      "target": "tests_conftest_rationale_11",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/conftest.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "tests_conftest_fake_redis_url",
+      "target": "tests_conftest_rationale_25",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_init_py",
+      "target": "redis_init_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tests_test_integration_py",
+      "target": "tests_test_integration_test_construction_returns_redis_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tests_test_integration_py",
+      "target": "tests_test_integration_test_set_get_round_trip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "tests_test_integration_py",
+      "target": "tests_test_integration_test_decode_responses_round_trip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "tests_test_integration_py",
+      "target": "tests_test_integration_test_custom_timeout_round_trip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "tests_test_integration_py",
+      "target": "tests_test_integration_test_server_shutdown_raises_connection_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L98",
+      "weight": 1.0,
+      "source": "tests_test_integration_py",
+      "target": "tests_test_integration_test_empty_url_returns_none_integration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_integration_py",
+      "target": "tests_test_integration_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_construction_returns_redis_client",
+      "target": "tests_test_integration_rationale_22",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_integration.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_construction_returns_redis_client",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_set_get_round_trip",
+      "target": "tests_test_integration_rationale_34",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_integration.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_set_get_round_trip",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_decode_responses_round_trip",
+      "target": "tests_test_integration_rationale_42",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_integration.py",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_decode_responses_round_trip",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_custom_timeout_round_trip",
+      "target": "tests_test_integration_rationale_52",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_integration.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_custom_timeout_round_trip",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_server_shutdown_raises_connection_error",
+      "target": "tests_test_integration_rationale_66",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_integration.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_server_shutdown_raises_connection_error",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_integration.py",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_empty_url_returns_none_integration",
+      "target": "tests_test_integration_rationale_99",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_integration.py",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "tests_test_integration_test_empty_url_returns_none_integration",
+      "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_debounce",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_checkvisible",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_on_click",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_getcellvalue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_rowcomparator",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_sortcolumn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_saved_filter_value",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L133",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_saved_hide100_value",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_table",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_table_body_rows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_no_rows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_ratio_columns",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_totals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L202",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_numer_denom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L448",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_match",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L270",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_stored_list",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L275",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_sorted_by_region",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L388",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_btn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L437",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_helpcheck",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L530",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_begin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L531",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_end",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L632",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_element",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L650",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_temp_scroll_marker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L658",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_line_height",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L662",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_scroll_marker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L667",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_line_top",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L668",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_line_number",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L693",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_header",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L699",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_js",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_updateheader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "htmlcov_coverage_html_cb_dd2e7eb5_rowcomparator",
+      "target": "htmlcov_coverage_html_cb_dd2e7eb5_getcellvalue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_aethon_redis_client_py",
+      "target": "redis_client_build_sentinel_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "src_aethon_redis_client_py",
+      "target": "redis_client_redis_from_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_aethon_redis_client_py",
+      "target": "redis_client_rationale_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L127",
+      "weight": 1.0,
+      "source": "redis_client_build_sentinel_client",
+      "target": "redis_client_redis_from_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "redis_client_build_sentinel_client",
+      "target": "redis_client_rationale_28",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "redis_client_redis_from_url",
+      "target": "redis_client_rationale_54",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "redis_init_rationale_1",
+      "target": "src_aethon_redis_init_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "changelog_md",
+      "target": "redis_changelog_changelog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "redis_changelog_changelog",
+      "target": "redis_changelog_1_1_0_2026_05_30",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "redis_changelog_changelog",
+      "target": "redis_changelog_1_0_0_2026_05_10",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "redis_changelog_1_1_0_2026_05_30",
+      "target": "redis_changelog_added",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "redis_changelog_1_1_0_2026_05_30",
+      "target": "redis_changelog_changed",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "redis_changelog_1_0_0_2026_05_10",
+      "target": "redis_changelog_added_20",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "redis_readme_aethon_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_local_development",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_install",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_usage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_how_it_works",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_url_schemes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_configuration",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L120",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_error_handling",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_observability_otel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_knowledge_graph",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "redis_readme_aethon_redis",
+      "target": "redis_readme_references",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "redis_readme_local_development",
+      "target": "redis_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "redis_readme_install",
+      "target": "redis_readme_codeblock_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "redis_readme_usage",
+      "target": "redis_readme_codeblock_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "redis_readme_how_it_works",
+      "target": "redis_readme_codeblock_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "redis_readme_observability_otel",
+      "target": "redis_readme_codeblock_5",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "b7f91b5ba620b4bf88f824434222b057a7cccc92"
+}

@@ -5,4 +5,4 @@ dist/
 build/
 htmlcov/
 .coverage
-graphify-out/
+graphify-out/cache/
