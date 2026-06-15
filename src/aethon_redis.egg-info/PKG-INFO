@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: aethon-redis
-Version: 1.0.0
+Version: 1.1.0
 Summary: Shared Redis client factory — handles redis:// and redis-sentinel:// schemes
-Requires-Python: >=3.11
-Requires-Dist: redis>=5.0
+Requires-Python: ==3.13.*
+Requires-Dist: redis<8,>=7.0

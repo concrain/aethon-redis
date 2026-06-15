@@ -3,9 +3,11 @@ pyproject.toml
 src/aethon/__init__.py
 src/aethon/redis/__init__.py
 src/aethon/redis/client.py
+src/aethon/redis/py.typed
 src/aethon_redis.egg-info/PKG-INFO
 src/aethon_redis.egg-info/SOURCES.txt
 src/aethon_redis.egg-info/dependency_links.txt
 src/aethon_redis.egg-info/requires.txt
 src/aethon_redis.egg-info/top_level.txt
+tests/test_integration.py
 tests/test_redis_from_url.py

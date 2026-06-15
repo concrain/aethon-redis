@@ -8,7 +8,7 @@ Sentinel URLs. Tier 1 — every service that touches Redis imports this package.
 ## Local development
 
 ```bash
-git clone https://gitlab.com/concrain-system/aethon/infra/api/redis.git
+git clone https://gitlab.com/concrain-system/aethon/infra/sidecar/redis.git
 cd redis
 pixi install -e dev
 pixi run -e dev test       # 28 tests, 100% coverage
