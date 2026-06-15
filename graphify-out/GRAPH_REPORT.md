@@ -10,7 +10,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `b7f91b5b`
+- Built from commit: `0c1016de`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -55,13 +55,13 @@
 ## Surprising Connections (you probably didn't know these)
 - `test_empty_url_returns_none()` --calls--> `redis_from_url()`  [INFERRED]
   tests/test_redis_from_url.py → src/aethon/redis/client.py
+- `test_malformed_url_raises_valueerror()` --calls--> `redis_from_url()`  [INFERRED]
+  tests/test_redis_from_url.py → src/aethon/redis/client.py
+- `test_garbage_url_raises()` --calls--> `redis_from_url()`  [INFERRED]
+  tests/test_redis_from_url.py → src/aethon/redis/client.py
 - `test_plain_redis_url()` --calls--> `redis_from_url()`  [INFERRED]
   tests/test_redis_from_url.py → src/aethon/redis/client.py
 - `test_plain_redis_url_decode_responses()` --calls--> `redis_from_url()`  [INFERRED]
-  tests/test_redis_from_url.py → src/aethon/redis/client.py
-- `test_sentinel_url_returns_master_client()` --calls--> `redis_from_url()`  [INFERRED]
-  tests/test_redis_from_url.py → src/aethon/redis/client.py
-- `test_sentinel_url_with_db_query_param()` --calls--> `redis_from_url()`  [INFERRED]
   tests/test_redis_from_url.py → src/aethon/redis/client.py
 
 ## Communities (25 total, 16 thin omitted)
@@ -80,7 +80,7 @@ Nodes (13): Integration tests for aethon.redis — real TCP via TcpFakeServer.  
 
 ### Community 3 - "Community 3"
 Cohesion: 0.29
-Nodes (6): Unit tests for aethon.redis.redis_from_url., decode_responses is forwarded to master_for()., test_empty_url_returns_none(), test_plain_redis_url(), test_plain_redis_url_decode_responses(), test_sentinel_url_decode_responses()
+Nodes (6): Unit tests for aethon.redis.redis_from_url., unix:// is not filtered — passes through to redis.from_url()., test_empty_url_returns_none(), test_garbage_url_raises(), test_malformed_url_raises_valueerror(), test_unix_socket_falls_through_to_redis_from_url()
 
 ### Community 4 - "Community 4"
 Cohesion: 0.29
@@ -88,7 +88,7 @@ Nodes (6): [1.0.0] — 2026-05-10, [1.1.0] — 2026-05-30, Added, Added, Changed
 
 ### Community 5 - "Community 5"
 Cohesion: 0.33
-Nodes (6): Return a Redis client from *url*, or ``None`` when *url* is empty.      **Error, redis_from_url(), Sentinel uses socket_timeout default (5.0) for both discovery and master., test_garbage_url_raises(), test_malformed_url_raises_valueerror(), test_sentinel_default_timeout()
+Nodes (6): Return a Redis client from *url*, or ``None`` when *url* is empty.      **Error, redis_from_url(), user:pass@ in sentinel URL is parsed but never forwarded., test_plain_redis_url(), test_plain_redis_url_decode_responses(), test_sentinel_credentials_silently_discarded()
 
 ### Community 6 - "Community 6"
 Cohesion: 0.33
