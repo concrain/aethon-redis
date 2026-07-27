@@ -9,7 +9,10 @@ import logging
 import urllib.parse
 
 import redis
+import redis.asyncio
 from redis import Redis
+from redis.asyncio import Redis as AsyncRedis
+from redis.asyncio.sentinel import Sentinel as AsyncSentinel
 from redis.sentinel import Sentinel
 
 logger = logging.getLogger(__name__)
@@ -134,3 +137,69 @@ def redis_from_url(
         timeout_kwargs["socket_connect_timeout"] = socket_connect_timeout
 
     return redis.from_url(url, decode_responses=decode_responses, **timeout_kwargs)
+
+
+def _build_sentinel_client_async(
+    host: str,
+    port: int,
+    master_name: str,
+    db: int,
+    decode_responses: bool,
+    socket_timeout: float,
+    socket_connect_timeout: float | None,
+    sentinel_socket_timeout: float | None,
+) -> AsyncRedis:
+    """Construct an async Sentinel master client with decoupled timeouts."""
+    sentinel_to = sentinel_socket_timeout if sentinel_socket_timeout is not None else socket_timeout
+
+    sentinel_kw: dict = {"socket_timeout": sentinel_to}
+    if socket_connect_timeout is not None:
+        sentinel_kw["socket_connect_timeout"] = socket_connect_timeout
+
+    master_kw: dict = {"socket_timeout": socket_timeout}
+    if socket_connect_timeout is not None:
+        master_kw["socket_connect_timeout"] = socket_connect_timeout
+
+    sentinel = AsyncSentinel(
+        [(host, port)],
+        sentinel_kwargs=sentinel_kw,
+        **master_kw,
+    )
+    return sentinel.master_for(master_name, db=db, decode_responses=decode_responses)
+
+
+def redis_from_url_async(
+    url: str,
+    decode_responses: bool = False,
+    socket_timeout: float = 5.0,
+    socket_connect_timeout: float | None = None,
+    sentinel_socket_timeout: float | None = None,
+) -> AsyncRedis | None:
+    """Return an async Redis client from *url*, or ``None`` when *url* is empty.
+
+    Async mirror of :func:`redis_from_url`.  Same URL parsing, same error
+    contract, same timeout defaults — but returns
+    :class:`redis.asyncio.Redis` instead of :class:`redis.Redis`.
+
+    See :func:`redis_from_url` for full parameter documentation.
+    """
+    if not url:
+        logger.warning("redis_from_url_async: url is empty — Redis client not created")
+        return None
+
+    if url.startswith("redis-sentinel://"):
+        parsed = urllib.parse.urlparse(url)
+        host = parsed.hostname or "localhost"
+        port = parsed.port or 26379
+        master_name = parsed.path.lstrip("/") or "mymaster"
+        db = int(urllib.parse.parse_qs(parsed.query).get("db", ["0"])[0])
+        return _build_sentinel_client_async(
+            host, port, master_name, db, decode_responses,
+            socket_timeout, socket_connect_timeout, sentinel_socket_timeout,
+        )
+
+    timeout_kwargs: dict = {"socket_timeout": socket_timeout}
+    if socket_connect_timeout is not None:
+        timeout_kwargs["socket_connect_timeout"] = socket_connect_timeout
+
+    return redis.asyncio.from_url(url, decode_responses=decode_responses, **timeout_kwargs)

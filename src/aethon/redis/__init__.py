@@ -1,11 +1,13 @@
 """aethon-redis — shared Redis client factory.
 
 Exports:
-    redis_from_url: Return a Redis client from a URL string.
-                    Handles both ``redis://`` and ``redis-sentinel://`` schemes.
-                    Returns ``None`` when the URL is empty.
+    redis_from_url:       Return a sync Redis client from a URL string.
+    redis_from_url_async: Return an async Redis client from a URL string.
+
+Both handle ``redis://`` and ``redis-sentinel://`` schemes.
+Both return ``None`` when the URL is empty.
 """
 
-from aethon.redis.client import redis_from_url
+from aethon.redis.client import redis_from_url, redis_from_url_async
 
-__all__ = ["redis_from_url"]
+__all__ = ["redis_from_url", "redis_from_url_async"]
