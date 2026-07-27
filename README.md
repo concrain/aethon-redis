@@ -1,7 +1,7 @@
 # aethon-redis
 
-Redis connection factory. One function, safe defaults, handles both plain Redis and
-Sentinel URLs. Tier 1 — every service that touches Redis imports this package.
+Redis connection factory. Two functions (sync + async), safe defaults, handles both
+plain Redis and Sentinel URLs. Tier 1 — every service that touches Redis imports this package.
 
 ---
 
@@ -11,7 +11,7 @@ Sentinel URLs. Tier 1 — every service that touches Redis imports this package.
 git clone https://gitlab.com/concrain-system/aethon/infra/sidecar/redis.git
 cd redis
 pixi install -e dev
-pixi run -e dev test       # 28 tests, 100% coverage
+pixi run -e dev test       # 48 tests, 100% coverage
 pixi run -e dev lint       # ruff
 pixi run -e dev typecheck  # pyright
 ```
@@ -25,7 +25,7 @@ No sibling repos required. No running Redis required — tests use `fakeredis.Tc
 ```toml
 # pixi.toml
 [pypi-dependencies]
-aethon-redis = "==1.1.0"
+aethon-redis = "==1.2.0"
 ```
 
 ---
@@ -33,7 +33,9 @@ aethon-redis = "==1.1.0"
 ## Usage
 
 ```python
-from aethon.redis import redis_from_url
+from aethon.redis import redis_from_url, redis_from_url_async
+
+# --- Sync ---
 
 # Plain redis:// — safe 5.0s default timeout
 client = redis_from_url("redis://localhost:6379/0")
@@ -61,6 +63,22 @@ client = redis_from_url("")  # returns None
 # Connection lifecycle — close when done
 with redis_from_url("redis://localhost:6379/0") as client:
     client.set("key", "value")
+
+# --- Async ---
+
+# Same API, returns redis.asyncio.Redis instead of redis.Redis
+async_client = redis_from_url_async("redis://localhost:6379/0")
+
+# Async sentinel
+async_client = redis_from_url_async(
+    "redis-sentinel://sentinel-host:26379/mymaster?db=0",
+    socket_timeout=10.0,
+    sentinel_socket_timeout=1.0,
+)
+
+# Close when done
+async with redis_from_url_async("redis://localhost:6379/0") as client:
+    await client.set("key", "value")
 ```
 
 ---
@@ -69,18 +87,19 @@ with redis_from_url("redis://localhost:6379/0") as client:
 
 ```mermaid
 flowchart TD
-    A([redis_from_url]) --> B{url empty?}
+    A([redis_from_url / redis_from_url_async]) --> B{url empty?}
     B -- yes --> C[log WARNING\nreturn None]
     B -- no --> D{scheme?}
     D -- redis-sentinel:// --> E[parse host, port,\nmaster_name, db]
-    E --> F[_build_sentinel_client]
-    F --> G{sentinel_socket_timeout\nset?}
-    G -- yes --> H[sentinel_kwargs =\nsentinel timeout]
-    G -- no --> I[sentinel_kwargs =\nsocket_timeout]
-    H --> J[Sentinel + master_for]
-    I --> J
-    J --> K([Redis client])
-    D -- "redis:// / rediss:// / unix://" --> L[redis.from_url\n+ socket_timeout\n+ socket_connect_timeout]
+    E --> F{sync or async?}
+    F -- sync --> G[_build_sentinel_client\nSentinel + master_for]
+    F -- async --> H[_build_sentinel_client_async\nAsyncSentinel + master_for]
+    G --> K([Redis / AsyncRedis client])
+    H --> K
+    D -- "redis:// / rediss:// / unix://" --> I{sync or async?}
+    I -- sync --> J[redis.from_url]
+    I -- async --> L[redis.asyncio.from_url]
+    J --> K
     L --> K
 ```
 
