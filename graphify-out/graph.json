@@ -9,7 +9,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_redis_tests_test_redis_from_url_py",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_redis_from_url.py"
     },
     {
@@ -18,7 +18,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L16",
       "id": "tests_test_redis_from_url_test_empty_url_returns_none",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_empty_url_returns_none()"
     },
     {
@@ -27,7 +27,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L28",
       "id": "tests_test_redis_from_url_test_plain_redis_url",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_plain_redis_url()"
     },
     {
@@ -36,7 +36,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L38",
       "id": "tests_test_redis_from_url_test_plain_redis_url_decode_responses",
-      "community": 4,
+      "community": 0,
       "norm_label": "test_plain_redis_url_decode_responses()"
     },
     {
@@ -45,7 +45,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L53",
       "id": "tests_test_redis_from_url_test_sentinel_url_returns_master_client",
-      "community": 17,
+      "community": 0,
       "norm_label": "test_sentinel_url_returns_master_client()"
     },
     {
@@ -54,7 +54,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L70",
       "id": "tests_test_redis_from_url_test_sentinel_url_with_db_query_param",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_sentinel_url_with_db_query_param()"
     },
     {
@@ -63,7 +63,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L84",
       "id": "tests_test_redis_from_url_test_sentinel_url_decode_responses",
-      "community": 7,
+      "community": 0,
       "norm_label": "test_sentinel_url_decode_responses()"
     },
     {
@@ -72,7 +72,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L106",
       "id": "tests_test_redis_from_url_test_malformed_url_raises_valueerror",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_malformed_url_raises_valueerror()"
     },
     {
@@ -81,7 +81,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L111",
       "id": "tests_test_redis_from_url_test_garbage_url_raises",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_garbage_url_raises()"
     },
     {
@@ -90,7 +90,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L117",
       "id": "tests_test_redis_from_url_test_sentinel_bad_db_raises_valueerror",
-      "community": 7,
+      "community": 0,
       "norm_label": "test_sentinel_bad_db_raises_valueerror()"
     },
     {
@@ -99,7 +99,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L123",
       "id": "tests_test_redis_from_url_test_sentinel_bad_port_raises_valueerror",
-      "community": 14,
+      "community": 0,
       "norm_label": "test_sentinel_bad_port_raises_valueerror()"
     },
     {
@@ -108,7 +108,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L129",
       "id": "tests_test_redis_from_url_test_sentinel_slash_in_master_name",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_sentinel_slash_in_master_name()"
     },
     {
@@ -117,7 +117,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L148",
       "id": "tests_test_redis_from_url_test_sentinel_credentials_silently_discarded",
-      "community": 16,
+      "community": 0,
       "norm_label": "test_sentinel_credentials_silently_discarded()"
     },
     {
@@ -126,7 +126,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L164",
       "id": "tests_test_redis_from_url_test_rediss_tls_falls_through_to_redis_from_url",
-      "community": 15,
+      "community": 0,
       "norm_label": "test_rediss_tls_falls_through_to_redis_from_url()"
     },
     {
@@ -135,7 +135,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L175",
       "id": "tests_test_redis_from_url_test_unix_socket_falls_through_to_redis_from_url",
-      "community": 18,
+      "community": 0,
       "norm_label": "test_unix_socket_falls_through_to_redis_from_url()"
     },
     {
@@ -144,7 +144,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L191",
       "id": "tests_test_redis_from_url_test_custom_socket_timeout",
-      "community": 12,
+      "community": 0,
       "norm_label": "test_custom_socket_timeout()"
     },
     {
@@ -153,7 +153,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L201",
       "id": "tests_test_redis_from_url_test_socket_connect_timeout_forwarded",
-      "community": 9,
+      "community": 0,
       "norm_label": "test_socket_connect_timeout_forwarded()"
     },
     {
@@ -162,7 +162,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L216",
       "id": "tests_test_redis_from_url_test_socket_connect_timeout_none_omitted",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_socket_connect_timeout_none_omitted()"
     },
     {
@@ -171,7 +171,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L230",
       "id": "tests_test_redis_from_url_test_sentinel_default_timeout",
-      "community": 10,
+      "community": 0,
       "norm_label": "test_sentinel_default_timeout()"
     },
     {
@@ -180,7 +180,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L243",
       "id": "tests_test_redis_from_url_test_sentinel_decoupled_timeouts",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_sentinel_decoupled_timeouts()"
     },
     {
@@ -189,7 +189,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L260",
       "id": "tests_test_redis_from_url_test_sentinel_connect_timeout_in_both",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_sentinel_connect_timeout_in_both()"
     },
     {
@@ -198,7 +198,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L280",
       "id": "tests_test_redis_from_url_test_sentinel_socket_timeout_ignored_for_plain_redis",
-      "community": 13,
+      "community": 0,
       "norm_label": "test_sentinel_socket_timeout_ignored_for_plain_redis()"
     },
     {
@@ -207,7 +207,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L293",
       "id": "tests_test_redis_from_url_test_none_url_returns_none",
-      "community": 11,
+      "community": 0,
       "norm_label": "test_none_url_returns_none()"
     },
     {
@@ -216,7 +216,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L1",
       "id": "tests_test_redis_from_url_rationale_1",
-      "community": 1,
+      "community": 0,
       "norm_label": "unit tests for aethon.redis.redis_from_url."
     },
     {
@@ -225,7 +225,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L54",
       "id": "tests_test_redis_from_url_rationale_54",
-      "community": 17,
+      "community": 0,
       "norm_label": "sentinel url returns the master_for() result."
     },
     {
@@ -234,7 +234,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L71",
       "id": "tests_test_redis_from_url_rationale_71",
-      "community": 1,
+      "community": 0,
       "norm_label": "?db=n is parsed and forwarded to master_for()."
     },
     {
@@ -243,7 +243,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L85",
       "id": "tests_test_redis_from_url_rationale_85",
-      "community": 7,
+      "community": 0,
       "norm_label": "decode_responses is forwarded to master_for()."
     },
     {
@@ -252,7 +252,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L118",
       "id": "tests_test_redis_from_url_rationale_118",
-      "community": 7,
+      "community": 0,
       "norm_label": "?db=abc \u2192 valueerror from int() conversion."
     },
     {
@@ -261,7 +261,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L124",
       "id": "tests_test_redis_from_url_rationale_124",
-      "community": 14,
+      "community": 0,
       "norm_label": "host:badport \u2192 valueerror from urllib.parse."
     },
     {
@@ -270,7 +270,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L130",
       "id": "tests_test_redis_from_url_rationale_130",
-      "community": 1,
+      "community": 0,
       "norm_label": "/my/master \u2192 lstrip('/') produces 'my/master' with slash.      current behavior:"
     },
     {
@@ -279,7 +279,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L149",
       "id": "tests_test_redis_from_url_rationale_149",
-      "community": 16,
+      "community": 0,
       "norm_label": "user:pass@ in sentinel url is parsed but never forwarded."
     },
     {
@@ -288,7 +288,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L165",
       "id": "tests_test_redis_from_url_rationale_165",
-      "community": 15,
+      "community": 0,
       "norm_label": "redss:// is not filtered \u2014 passes through to redis.from_url()."
     },
     {
@@ -297,7 +297,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L176",
       "id": "tests_test_redis_from_url_rationale_176",
-      "community": 18,
+      "community": 0,
       "norm_label": "unix:// is not filtered \u2014 passes through to redis.from_url()."
     },
     {
@@ -306,7 +306,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L192",
       "id": "tests_test_redis_from_url_rationale_192",
-      "community": 12,
+      "community": 0,
       "norm_label": "socket_timeout kwarg is forwarded to redis.from_url()."
     },
     {
@@ -315,7 +315,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L202",
       "id": "tests_test_redis_from_url_rationale_202",
-      "community": 9,
+      "community": 0,
       "norm_label": "socket_connect_timeout is forwarded when not none."
     },
     {
@@ -324,7 +324,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L217",
       "id": "tests_test_redis_from_url_rationale_217",
-      "community": 1,
+      "community": 0,
       "norm_label": "socket_connect_timeout=none is not passed to redis.from_url()."
     },
     {
@@ -333,7 +333,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L231",
       "id": "tests_test_redis_from_url_rationale_231",
-      "community": 10,
+      "community": 0,
       "norm_label": "sentinel uses socket_timeout default (5.0) for both discovery and master."
     },
     {
@@ -342,7 +342,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L244",
       "id": "tests_test_redis_from_url_rationale_244",
-      "community": 1,
+      "community": 0,
       "norm_label": "sentinel_socket_timeout decouples discovery from master timeout."
     },
     {
@@ -351,7 +351,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L261",
       "id": "tests_test_redis_from_url_rationale_261",
-      "community": 1,
+      "community": 0,
       "norm_label": "socket_connect_timeout appears in sentinel_kwargs and master kwargs."
     },
     {
@@ -360,7 +360,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L281",
       "id": "tests_test_redis_from_url_rationale_281",
-      "community": 13,
+      "community": 0,
       "norm_label": "sentinel_socket_timeout is silently ignored for redis:// urls."
     },
     {
@@ -369,7 +369,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_redis_from_url.py",
       "source_location": "L294",
       "id": "tests_test_redis_from_url_rationale_294",
-      "community": 11,
+      "community": 0,
       "norm_label": "none is caught by 'if not url:' but is not a supported input.      gate 1 decisi"
     },
     {
@@ -378,7 +378,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/conftest.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_redis_tests_conftest_py",
-      "community": 6,
+      "community": 7,
       "norm_label": "conftest.py"
     },
     {
@@ -387,7 +387,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/conftest.py",
       "source_location": "L10",
       "id": "tests_conftest_fake_redis_server",
-      "community": 6,
+      "community": 7,
       "norm_label": "fake_redis_server()"
     },
     {
@@ -396,7 +396,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/conftest.py",
       "source_location": "L24",
       "id": "tests_conftest_fake_redis_url",
-      "community": 6,
+      "community": 7,
       "norm_label": "fake_redis_url()"
     },
     {
@@ -405,7 +405,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/conftest.py",
       "source_location": "L1",
       "id": "tests_conftest_rationale_1",
-      "community": 6,
+      "community": 7,
       "norm_label": "shared fixtures for aethon-redis tests."
     },
     {
@@ -414,7 +414,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/conftest.py",
       "source_location": "L11",
       "id": "tests_conftest_rationale_11",
-      "community": 6,
+      "community": 7,
       "norm_label": "session-scoped tcpfakeserver bound to an auto-assigned port.      yields the ser"
     },
     {
@@ -423,8 +423,341 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/conftest.py",
       "source_location": "L25",
       "id": "tests_conftest_rationale_25",
-      "community": 6,
+      "community": 7,
       "norm_label": "redis url pointing at the session-scoped tcpfakeserver."
+    },
+    {
+      "label": "test_redis_from_url_async.py",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L1",
+      "id": "tests_test_redis_from_url_async_py",
+      "community": 1,
+      "norm_label": "test_redis_from_url_async.py"
+    },
+    {
+      "label": "test_empty_url_returns_none()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L19",
+      "id": "tests_test_redis_from_url_async_test_empty_url_returns_none",
+      "community": 1,
+      "norm_label": "test_empty_url_returns_none()"
+    },
+    {
+      "label": "test_plain_redis_url()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L31",
+      "id": "tests_test_redis_from_url_async_test_plain_redis_url",
+      "community": 1,
+      "norm_label": "test_plain_redis_url()"
+    },
+    {
+      "label": "test_plain_redis_url_decode_responses()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L41",
+      "id": "tests_test_redis_from_url_async_test_plain_redis_url_decode_responses",
+      "community": 1,
+      "norm_label": "test_plain_redis_url_decode_responses()"
+    },
+    {
+      "label": "test_sentinel_url_returns_master_client()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L56",
+      "id": "tests_test_redis_from_url_async_test_sentinel_url_returns_master_client",
+      "community": 1,
+      "norm_label": "test_sentinel_url_returns_master_client()"
+    },
+    {
+      "label": "test_sentinel_url_with_db_query_param()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L73",
+      "id": "tests_test_redis_from_url_async_test_sentinel_url_with_db_query_param",
+      "community": 1,
+      "norm_label": "test_sentinel_url_with_db_query_param()"
+    },
+    {
+      "label": "test_sentinel_url_decode_responses()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L87",
+      "id": "tests_test_redis_from_url_async_test_sentinel_url_decode_responses",
+      "community": 1,
+      "norm_label": "test_sentinel_url_decode_responses()"
+    },
+    {
+      "label": "test_malformed_url_raises_valueerror()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L108",
+      "id": "tests_test_redis_from_url_async_test_malformed_url_raises_valueerror",
+      "community": 1,
+      "norm_label": "test_malformed_url_raises_valueerror()"
+    },
+    {
+      "label": "test_garbage_url_raises()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L113",
+      "id": "tests_test_redis_from_url_async_test_garbage_url_raises",
+      "community": 1,
+      "norm_label": "test_garbage_url_raises()"
+    },
+    {
+      "label": "test_sentinel_bad_db_raises_valueerror()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L118",
+      "id": "tests_test_redis_from_url_async_test_sentinel_bad_db_raises_valueerror",
+      "community": 1,
+      "norm_label": "test_sentinel_bad_db_raises_valueerror()"
+    },
+    {
+      "label": "test_sentinel_bad_port_raises_valueerror()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L124",
+      "id": "tests_test_redis_from_url_async_test_sentinel_bad_port_raises_valueerror",
+      "community": 1,
+      "norm_label": "test_sentinel_bad_port_raises_valueerror()"
+    },
+    {
+      "label": "test_custom_socket_timeout()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L135",
+      "id": "tests_test_redis_from_url_async_test_custom_socket_timeout",
+      "community": 1,
+      "norm_label": "test_custom_socket_timeout()"
+    },
+    {
+      "label": "test_socket_connect_timeout_forwarded()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L145",
+      "id": "tests_test_redis_from_url_async_test_socket_connect_timeout_forwarded",
+      "community": 1,
+      "norm_label": "test_socket_connect_timeout_forwarded()"
+    },
+    {
+      "label": "test_socket_connect_timeout_none_omitted()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L160",
+      "id": "tests_test_redis_from_url_async_test_socket_connect_timeout_none_omitted",
+      "community": 1,
+      "norm_label": "test_socket_connect_timeout_none_omitted()"
+    },
+    {
+      "label": "test_sentinel_default_timeout()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L174",
+      "id": "tests_test_redis_from_url_async_test_sentinel_default_timeout",
+      "community": 1,
+      "norm_label": "test_sentinel_default_timeout()"
+    },
+    {
+      "label": "test_sentinel_decoupled_timeouts()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L187",
+      "id": "tests_test_redis_from_url_async_test_sentinel_decoupled_timeouts",
+      "community": 1,
+      "norm_label": "test_sentinel_decoupled_timeouts()"
+    },
+    {
+      "label": "test_sentinel_connect_timeout_in_both()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L204",
+      "id": "tests_test_redis_from_url_async_test_sentinel_connect_timeout_in_both",
+      "community": 1,
+      "norm_label": "test_sentinel_connect_timeout_in_both()"
+    },
+    {
+      "label": "test_sentinel_socket_timeout_ignored_for_plain_redis()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L224",
+      "id": "tests_test_redis_from_url_async_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "community": 1,
+      "norm_label": "test_sentinel_socket_timeout_ignored_for_plain_redis()"
+    },
+    {
+      "label": "test_rediss_tls_falls_through()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L241",
+      "id": "tests_test_redis_from_url_async_test_rediss_tls_falls_through",
+      "community": 1,
+      "norm_label": "test_rediss_tls_falls_through()"
+    },
+    {
+      "label": "test_unix_socket_falls_through()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L252",
+      "id": "tests_test_redis_from_url_async_test_unix_socket_falls_through",
+      "community": 1,
+      "norm_label": "test_unix_socket_falls_through()"
+    },
+    {
+      "label": "test_none_url_returns_none()",
+      "file_type": "code",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L268",
+      "id": "tests_test_redis_from_url_async_test_none_url_returns_none",
+      "community": 1,
+      "norm_label": "test_none_url_returns_none()"
+    },
+    {
+      "label": "Unit tests for aethon.redis.redis_from_url_async.  Mirrors test_redis_from_url.p",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L1",
+      "id": "tests_test_redis_from_url_async_rationale_1",
+      "community": 1,
+      "norm_label": "unit tests for aethon.redis.redis_from_url_async.  mirrors test_redis_from_url.p"
+    },
+    {
+      "label": "Sentinel URL returns the master_for() result.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L57",
+      "id": "tests_test_redis_from_url_async_rationale_57",
+      "community": 1,
+      "norm_label": "sentinel url returns the master_for() result."
+    },
+    {
+      "label": "?db=N is parsed and forwarded to master_for().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L74",
+      "id": "tests_test_redis_from_url_async_rationale_74",
+      "community": 1,
+      "norm_label": "?db=n is parsed and forwarded to master_for()."
+    },
+    {
+      "label": "decode_responses is forwarded to master_for().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L88",
+      "id": "tests_test_redis_from_url_async_rationale_88",
+      "community": 1,
+      "norm_label": "decode_responses is forwarded to master_for()."
+    },
+    {
+      "label": "?db=abc -> ValueError from int() conversion.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L119",
+      "id": "tests_test_redis_from_url_async_rationale_119",
+      "community": 1,
+      "norm_label": "?db=abc -> valueerror from int() conversion."
+    },
+    {
+      "label": "host:badport -> ValueError from urllib.parse.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L125",
+      "id": "tests_test_redis_from_url_async_rationale_125",
+      "community": 1,
+      "norm_label": "host:badport -> valueerror from urllib.parse."
+    },
+    {
+      "label": "socket_timeout kwarg is forwarded to redis.asyncio.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L136",
+      "id": "tests_test_redis_from_url_async_rationale_136",
+      "community": 1,
+      "norm_label": "socket_timeout kwarg is forwarded to redis.asyncio.from_url()."
+    },
+    {
+      "label": "socket_connect_timeout is forwarded when not None.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L146",
+      "id": "tests_test_redis_from_url_async_rationale_146",
+      "community": 1,
+      "norm_label": "socket_connect_timeout is forwarded when not none."
+    },
+    {
+      "label": "socket_connect_timeout=None is NOT passed to redis.asyncio.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L161",
+      "id": "tests_test_redis_from_url_async_rationale_161",
+      "community": 1,
+      "norm_label": "socket_connect_timeout=none is not passed to redis.asyncio.from_url()."
+    },
+    {
+      "label": "Sentinel uses socket_timeout default (5.0) for both discovery and master.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L175",
+      "id": "tests_test_redis_from_url_async_rationale_175",
+      "community": 1,
+      "norm_label": "sentinel uses socket_timeout default (5.0) for both discovery and master."
+    },
+    {
+      "label": "sentinel_socket_timeout decouples discovery from master timeout.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L188",
+      "id": "tests_test_redis_from_url_async_rationale_188",
+      "community": 1,
+      "norm_label": "sentinel_socket_timeout decouples discovery from master timeout."
+    },
+    {
+      "label": "socket_connect_timeout appears in sentinel_kwargs and master kwargs.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L205",
+      "id": "tests_test_redis_from_url_async_rationale_205",
+      "community": 1,
+      "norm_label": "socket_connect_timeout appears in sentinel_kwargs and master kwargs."
+    },
+    {
+      "label": "sentinel_socket_timeout is silently ignored for redis:// URLs.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L225",
+      "id": "tests_test_redis_from_url_async_rationale_225",
+      "community": 1,
+      "norm_label": "sentinel_socket_timeout is silently ignored for redis:// urls."
+    },
+    {
+      "label": "rediss:// passes through to redis.asyncio.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L242",
+      "id": "tests_test_redis_from_url_async_rationale_242",
+      "community": 1,
+      "norm_label": "rediss:// passes through to redis.asyncio.from_url()."
+    },
+    {
+      "label": "unix:// passes through to redis.asyncio.from_url().",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L253",
+      "id": "tests_test_redis_from_url_async_rationale_253",
+      "community": 1,
+      "norm_label": "unix:// passes through to redis.asyncio.from_url()."
+    },
+    {
+      "label": "None is caught by 'if not url:' \u2014 same as sync variant.",
+      "file_type": "rationale",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L269",
+      "id": "tests_test_redis_from_url_async_rationale_269",
+      "community": 1,
+      "norm_label": "none is caught by 'if not url:' \u2014 same as sync variant."
     },
     {
       "label": "__init__.py",
@@ -432,7 +765,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/__init__.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_redis_tests_init_py",
-      "community": 19,
+      "community": 9,
       "norm_label": "__init__.py"
     },
     {
@@ -441,7 +774,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_redis_tests_test_integration_py",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_integration.py"
     },
     {
@@ -450,7 +783,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L21",
       "id": "tests_test_integration_test_construction_returns_redis_client",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_construction_returns_redis_client()"
     },
     {
@@ -459,7 +792,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L33",
       "id": "tests_test_integration_test_set_get_round_trip",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_set_get_round_trip()"
     },
     {
@@ -468,7 +801,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L41",
       "id": "tests_test_integration_test_decode_responses_round_trip",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_decode_responses_round_trip()"
     },
     {
@@ -477,7 +810,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L51",
       "id": "tests_test_integration_test_custom_timeout_round_trip",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_custom_timeout_round_trip()"
     },
     {
@@ -486,7 +819,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L65",
       "id": "tests_test_integration_test_server_shutdown_raises_connection_error",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_server_shutdown_raises_connection_error()"
     },
     {
@@ -495,7 +828,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L98",
       "id": "tests_test_integration_test_empty_url_returns_none_integration",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_empty_url_returns_none_integration()"
     },
     {
@@ -504,7 +837,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L1",
       "id": "tests_test_integration_rationale_1",
-      "community": 3,
+      "community": 4,
       "norm_label": "integration tests for aethon.redis \u2014 real tcp via tcpfakeserver.  these tests ex"
     },
     {
@@ -513,7 +846,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L22",
       "id": "tests_test_integration_rationale_22",
-      "community": 3,
+      "community": 4,
       "norm_label": "redis_from_url returns a redis instance (redis-py connects lazily)."
     },
     {
@@ -522,7 +855,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L34",
       "id": "tests_test_integration_rationale_34",
-      "community": 3,
+      "community": 4,
       "norm_label": "set and get a key through the factory-created client."
     },
     {
@@ -531,7 +864,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L42",
       "id": "tests_test_integration_rationale_42",
-      "community": 3,
+      "community": 4,
       "norm_label": "decode_responses=true returns str, not bytes."
     },
     {
@@ -540,7 +873,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L52",
       "id": "tests_test_integration_rationale_52",
-      "community": 3,
+      "community": 4,
       "norm_label": "custom socket_timeout works for normal operations."
     },
     {
@@ -549,7 +882,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L66",
       "id": "tests_test_integration_rationale_66",
-      "community": 3,
+      "community": 4,
       "norm_label": "after server shutdown, client raises connectionerror (not hang).      uses a ded"
     },
     {
@@ -558,7 +891,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L99",
       "id": "tests_test_integration_rationale_99",
-      "community": 3,
+      "community": 4,
       "norm_label": "empty url returns none without contacting any server."
     },
     {
@@ -567,7 +900,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_redis_htmlcov_coverage_html_cb_dd2e7eb5_js",
-      "community": 0,
+      "community": 2,
       "norm_label": "coverage_html_cb_dd2e7eb5.js"
     },
     {
@@ -576,7 +909,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L11",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_debounce",
-      "community": 0,
+      "community": 2,
       "norm_label": "debounce()"
     },
     {
@@ -585,7 +918,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L21",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_checkvisible",
-      "community": 0,
+      "community": 2,
       "norm_label": "checkvisible()"
     },
     {
@@ -594,7 +927,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L28",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_on_click",
-      "community": 0,
+      "community": 2,
       "norm_label": "on_click()"
     },
     {
@@ -603,7 +936,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L36",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_getcellvalue",
-      "community": 0,
+      "community": 2,
       "norm_label": "getcellvalue()"
     },
     {
@@ -612,7 +945,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L50",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_rowcomparator",
-      "community": 0,
+      "community": 2,
       "norm_label": "rowcomparator()"
     },
     {
@@ -621,7 +954,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L59",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_sortcolumn",
-      "community": 0,
+      "community": 2,
       "norm_label": "sortcolumn()"
     },
     {
@@ -630,7 +963,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L129",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_saved_filter_value",
-      "community": 0,
+      "community": 2,
       "norm_label": "saved_filter_value"
     },
     {
@@ -639,7 +972,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L133",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_saved_hide100_value",
-      "community": 0,
+      "community": 2,
       "norm_label": "saved_hide100_value"
     },
     {
@@ -648,7 +981,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L139",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_table",
-      "community": 0,
+      "community": 2,
       "norm_label": "table"
     },
     {
@@ -657,7 +990,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L140",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_table_body_rows",
-      "community": 0,
+      "community": 2,
       "norm_label": "table_body_rows"
     },
     {
@@ -666,7 +999,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L141",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_no_rows",
-      "community": 0,
+      "community": 2,
       "norm_label": "no_rows"
     },
     {
@@ -675,7 +1008,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L144",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_ratio_columns",
-      "community": 0,
+      "community": 2,
       "norm_label": "ratio_columns"
     },
     {
@@ -684,7 +1017,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L149",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_totals",
-      "community": 0,
+      "community": 2,
       "norm_label": "totals"
     },
     {
@@ -693,7 +1026,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L180",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_numer_denom",
-      "community": 0,
+      "community": 2,
       "norm_label": "[numer, denom]"
     },
     {
@@ -702,7 +1035,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L236",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_match",
-      "community": 0,
+      "community": 2,
       "norm_label": "match"
     },
     {
@@ -711,7 +1044,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L270",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_stored_list",
-      "community": 0,
+      "community": 2,
       "norm_label": "stored_list"
     },
     {
@@ -720,7 +1053,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L275",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_sorted_by_region",
-      "community": 0,
+      "community": 2,
       "norm_label": "sorted_by_region"
     },
     {
@@ -729,7 +1062,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L375",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_btn",
-      "community": 0,
+      "community": 2,
       "norm_label": "btn"
     },
     {
@@ -738,7 +1071,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L437",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_helpcheck",
-      "community": 0,
+      "community": 2,
       "norm_label": "helpcheck"
     },
     {
@@ -747,7 +1080,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L530",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_begin",
-      "community": 0,
+      "community": 2,
       "norm_label": "begin"
     },
     {
@@ -756,7 +1089,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L531",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_end",
-      "community": 0,
+      "community": 2,
       "norm_label": "end"
     },
     {
@@ -765,7 +1098,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L632",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_element",
-      "community": 0,
+      "community": 2,
       "norm_label": "element"
     },
     {
@@ -774,7 +1107,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L650",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_temp_scroll_marker",
-      "community": 0,
+      "community": 2,
       "norm_label": "temp_scroll_marker"
     },
     {
@@ -783,7 +1116,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L658",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_line_height",
-      "community": 0,
+      "community": 2,
       "norm_label": "line_height"
     },
     {
@@ -792,7 +1125,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L662",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_scroll_marker",
-      "community": 0,
+      "community": 2,
       "norm_label": "scroll_marker"
     },
     {
@@ -801,7 +1134,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L667",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_line_top",
-      "community": 0,
+      "community": 2,
       "norm_label": "line_top"
     },
     {
@@ -810,7 +1143,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L668",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_line_number",
-      "community": 0,
+      "community": 2,
       "norm_label": "line_number"
     },
     {
@@ -819,7 +1152,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L693",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_header",
-      "community": 0,
+      "community": 2,
       "norm_label": "header"
     },
     {
@@ -828,7 +1161,7 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L699",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_updateheader",
-      "community": 0,
+      "community": 2,
       "norm_label": "updateheader()"
     },
     {
@@ -837,104 +1170,167 @@
       "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/__init__.py",
       "source_location": "L1",
       "id": "users_concrain_aethon_infra_api_redis_src_aethon_init_py",
-      "community": 20,
+      "community": 10,
       "norm_label": "__init__.py"
     },
     {
       "label": "client.py",
       "file_type": "code",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_file": "src/aethon/redis/client.py",
       "source_location": "L1",
-      "id": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py",
-      "community": 4,
+      "id": "src_aethon_redis_client_py",
+      "community": 6,
       "norm_label": "client.py"
     },
     {
       "label": "_build_sentinel_client()",
       "file_type": "code",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
-      "source_location": "L18",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L21",
       "id": "redis_client_build_sentinel_client",
-      "community": 4,
+      "community": 6,
       "norm_label": "_build_sentinel_client()"
     },
     {
       "label": "redis_from_url()",
       "file_type": "code",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
-      "source_location": "L47",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L50",
       "id": "redis_client_redis_from_url",
-      "community": 4,
+      "community": 0,
       "norm_label": "redis_from_url()"
+    },
+    {
+      "label": "_build_sentinel_client_async()",
+      "file_type": "code",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L142",
+      "id": "redis_client_build_sentinel_client_async",
+      "community": 6,
+      "norm_label": "_build_sentinel_client_async()"
+    },
+    {
+      "label": "redis_from_url_async()",
+      "file_type": "code",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L171",
+      "id": "redis_client_redis_from_url_async",
+      "community": 1,
+      "norm_label": "redis_from_url_async()"
     },
     {
       "label": "Redis client factory \u2014 handles redis:// and redis-sentinel:// schemes.  redis-se",
       "file_type": "rationale",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_file": "src/aethon/redis/client.py",
       "source_location": "L1",
       "id": "redis_client_rationale_1",
-      "community": 4,
+      "community": 6,
       "norm_label": "redis client factory \u2014 handles redis:// and redis-sentinel:// schemes.  redis-se"
     },
     {
       "label": "Construct a Sentinel master client with decoupled timeouts.",
       "file_type": "rationale",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
-      "source_location": "L28",
-      "id": "redis_client_rationale_28",
-      "community": 4,
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L31",
+      "id": "redis_client_rationale_31",
+      "community": 6,
       "norm_label": "construct a sentinel master client with decoupled timeouts."
     },
     {
       "label": "Return a Redis client from *url*, or ``None`` when *url* is empty.      **Error",
       "file_type": "rationale",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
-      "source_location": "L54",
-      "id": "redis_client_rationale_54",
-      "community": 4,
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L57",
+      "id": "redis_client_rationale_57",
+      "community": 0,
       "norm_label": "return a redis client from *url*, or ``none`` when *url* is empty.      **error"
+    },
+    {
+      "label": "Construct an async Sentinel master client with decoupled timeouts.",
+      "file_type": "rationale",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L152",
+      "id": "redis_client_rationale_152",
+      "community": 6,
+      "norm_label": "construct an async sentinel master client with decoupled timeouts."
+    },
+    {
+      "label": "Return an async Redis client from *url*, or ``None`` when *url* is empty.      A",
+      "file_type": "rationale",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L178",
+      "id": "redis_client_rationale_178",
+      "community": 1,
+      "norm_label": "return an async redis client from *url*, or ``none`` when *url* is empty.      a"
     },
     {
       "label": "__init__.py",
       "file_type": "code",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/__init__.py",
+      "source_file": "src/aethon/redis/__init__.py",
       "source_location": "L1",
-      "id": "users_concrain_aethon_infra_api_redis_src_aethon_redis_init_py",
+      "id": "src_aethon_redis_init_py",
       "community": 8,
       "norm_label": "__init__.py"
     },
     {
-      "label": "aethon-redis \u2014 shared Redis client factory.  Exports:     redis_from_url: Return",
+      "label": "aethon-redis \u2014 shared Redis client factory.  Exports:     redis_from_url:",
       "file_type": "rationale",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/__init__.py",
+      "source_file": "src/aethon/redis/__init__.py",
       "source_location": "L1",
       "id": "redis_init_rationale_1",
       "community": 8,
-      "norm_label": "aethon-redis \u2014 shared redis client factory.  exports:     redis_from_url: return"
+      "norm_label": "aethon-redis \u2014 shared redis client factory.  exports:     redis_from_url:"
     },
     {
       "label": "CHANGELOG.md",
       "file_type": "document",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
+      "source_file": "CHANGELOG.md",
       "source_location": "L1",
-      "id": "users_concrain_aethon_infra_api_redis_changelog_md",
+      "id": "changelog_md",
       "community": 5,
       "norm_label": "changelog.md"
     },
     {
       "label": "Changelog",
       "file_type": "document",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
+      "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "id": "redis_changelog_changelog",
       "community": 5,
       "norm_label": "changelog"
     },
     {
+      "label": "[Unreleased]",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L3",
+      "id": "redis_changelog_unreleased",
+      "community": 5,
+      "norm_label": "[unreleased]"
+    },
+    {
+      "label": "[1.2.0] \u2014 2026-07-26",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "id": "redis_changelog_1_2_0_2026_07_26",
+      "community": 5,
+      "norm_label": "[1.2.0] \u2014 2026-07-26"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L7",
+      "id": "redis_changelog_added",
+      "community": 5,
+      "norm_label": "added"
+    },
+    {
       "label": "[1.1.0] \u2014 2026-05-30",
       "file_type": "document",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
-      "source_location": "L3",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L14",
       "id": "redis_changelog_1_1_0_2026_05_30",
       "community": 5,
       "norm_label": "[1.1.0] \u2014 2026-05-30"
@@ -942,17 +1338,17 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
-      "source_location": "L5",
-      "id": "redis_changelog_added",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L16",
+      "id": "redis_changelog_added_16",
       "community": 5,
       "norm_label": "added"
     },
     {
       "label": "Changed",
       "file_type": "document",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
-      "source_location": "L13",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L24",
       "id": "redis_changelog_changed",
       "community": 5,
       "norm_label": "changed"
@@ -960,8 +1356,8 @@
     {
       "label": "[1.0.0] \u2014 2026-05-10",
       "file_type": "document",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
-      "source_location": "L18",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L29",
       "id": "redis_changelog_1_0_0_2026_05_10",
       "community": 5,
       "norm_label": "[1.0.0] \u2014 2026-05-10"
@@ -969,9 +1365,9 @@
     {
       "label": "Added",
       "file_type": "document",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
-      "source_location": "L20",
-      "id": "redis_changelog_added_20",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L31",
+      "id": "redis_changelog_added_31",
       "community": 5,
       "norm_label": "added"
     },
@@ -981,7 +1377,7 @@
       "source_file": "README.md",
       "source_location": "L1",
       "id": "readme_md",
-      "community": 2,
+      "community": 3,
       "norm_label": "readme.md"
     },
     {
@@ -990,7 +1386,7 @@
       "source_file": "README.md",
       "source_location": "L1",
       "id": "redis_readme_aethon_redis",
-      "community": 2,
+      "community": 3,
       "norm_label": "aethon-redis"
     },
     {
@@ -999,7 +1395,7 @@
       "source_file": "README.md",
       "source_location": "L8",
       "id": "redis_readme_local_development",
-      "community": 2,
+      "community": 3,
       "norm_label": "local development"
     },
     {
@@ -1008,7 +1404,7 @@
       "source_file": "README.md",
       "source_location": "L10",
       "id": "redis_readme_codeblock_1",
-      "community": 2,
+      "community": 3,
       "norm_label": "code:bash (git clone https://gitlab.com/concrain-system/aethon/infra/si)"
     },
     {
@@ -1017,7 +1413,7 @@
       "source_file": "README.md",
       "source_location": "L23",
       "id": "redis_readme_install",
-      "community": 2,
+      "community": 3,
       "norm_label": "install"
     },
     {
@@ -1026,7 +1422,7 @@
       "source_file": "README.md",
       "source_location": "L25",
       "id": "redis_readme_codeblock_2",
-      "community": 2,
+      "community": 3,
       "norm_label": "code:toml (# pixi.toml)"
     },
     {
@@ -1035,7 +1431,7 @@
       "source_file": "README.md",
       "source_location": "L33",
       "id": "redis_readme_usage",
-      "community": 2,
+      "community": 3,
       "norm_label": "usage"
     },
     {
@@ -1044,7 +1440,7 @@
       "source_file": "README.md",
       "source_location": "L35",
       "id": "redis_readme_codeblock_3",
-      "community": 2,
+      "community": 3,
       "norm_label": "code:python (from aethon.redis import redis_from_url)"
     },
     {
@@ -1053,7 +1449,7 @@
       "source_file": "README.md",
       "source_location": "L68",
       "id": "redis_readme_how_it_works",
-      "community": 2,
+      "community": 3,
       "norm_label": "how it works"
     },
     {
@@ -1062,7 +1458,7 @@
       "source_file": "README.md",
       "source_location": "L70",
       "id": "redis_readme_codeblock_4",
-      "community": 2,
+      "community": 3,
       "norm_label": "code:mermaid (flowchart td)"
     },
     {
@@ -1071,7 +1467,7 @@
       "source_file": "README.md",
       "source_location": "L89",
       "id": "redis_readme_url_schemes",
-      "community": 2,
+      "community": 3,
       "norm_label": "url schemes"
     },
     {
@@ -1080,7 +1476,7 @@
       "source_file": "README.md",
       "source_location": "L101",
       "id": "redis_readme_configuration",
-      "community": 2,
+      "community": 3,
       "norm_label": "configuration"
     },
     {
@@ -1089,7 +1485,7 @@
       "source_file": "README.md",
       "source_location": "L120",
       "id": "redis_readme_error_handling",
-      "community": 2,
+      "community": 3,
       "norm_label": "error handling"
     },
     {
@@ -1098,7 +1494,7 @@
       "source_file": "README.md",
       "source_location": "L135",
       "id": "redis_readme_observability_otel",
-      "community": 2,
+      "community": 3,
       "norm_label": "observability (otel)"
     },
     {
@@ -1107,7 +1503,7 @@
       "source_file": "README.md",
       "source_location": "L141",
       "id": "redis_readme_codeblock_5",
-      "community": 2,
+      "community": 3,
       "norm_label": "code:python (from redis.observability import get_observability_instance, )"
     },
     {
@@ -1116,7 +1512,7 @@
       "source_file": "README.md",
       "source_location": "L152",
       "id": "redis_readme_knowledge_graph",
-      "community": 2,
+      "community": 3,
       "norm_label": "knowledge graph"
     },
     {
@@ -1125,15 +1521,69 @@
       "source_file": "README.md",
       "source_location": "L161",
       "id": "redis_readme_references",
-      "community": 2,
+      "community": 3,
       "norm_label": "references"
+    },
+    {
+      "label": "client.py",
+      "file_type": "code",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_location": "L1",
+      "community": 6,
+      "norm_label": "client.py",
+      "id": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py"
+    },
+    {
+      "label": "Construct a Sentinel master client with decoupled timeouts.",
+      "file_type": "rationale",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_location": "L28",
+      "community": 6,
+      "norm_label": "construct a sentinel master client with decoupled timeouts.",
+      "id": "redis_client_rationale_28"
+    },
+    {
+      "label": "Return a Redis client from *url*, or ``None`` when *url* is empty.      **Error",
+      "file_type": "rationale",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_location": "L54",
+      "community": 0,
+      "norm_label": "return a redis client from *url*, or ``none`` when *url* is empty.      **error",
+      "id": "redis_client_rationale_54"
+    },
+    {
+      "label": "__init__.py",
+      "file_type": "code",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/__init__.py",
+      "source_location": "L1",
+      "community": 8,
+      "norm_label": "__init__.py",
+      "id": "users_concrain_aethon_infra_api_redis_src_aethon_redis_init_py"
+    },
+    {
+      "label": "CHANGELOG.md",
+      "file_type": "document",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
+      "source_location": "L1",
+      "community": 5,
+      "norm_label": "changelog.md",
+      "id": "users_concrain_aethon_infra_api_redis_changelog_md"
+    },
+    {
+      "label": "Added",
+      "file_type": "document",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
+      "source_location": "L20",
+      "community": 5,
+      "norm_label": "added",
+      "id": "redis_changelog_added_20"
     },
     {
       "label": "test_redis_from_url.py",
       "file_type": "code",
       "source_file": "tests/test_redis_from_url.py",
       "source_location": "L1",
-      "community": 1,
+      "community": 0,
       "norm_label": "test_redis_from_url.py",
       "id": "tests_test_redis_from_url_py"
     },
@@ -1142,7 +1592,7 @@
       "file_type": "code",
       "source_file": "tests/conftest.py",
       "source_location": "L1",
-      "community": 6,
+      "community": 7,
       "norm_label": "conftest.py",
       "id": "tests_conftest_py"
     },
@@ -1160,7 +1610,7 @@
       "file_type": "code",
       "source_file": "tests/test_integration.py",
       "source_location": "L1",
-      "community": 3,
+      "community": 4,
       "norm_label": "test_integration.py",
       "id": "tests_test_integration_py"
     },
@@ -1169,7 +1619,7 @@
       "file_type": "code",
       "source_file": "htmlcov/coverage_html_cb_dd2e7eb5.js",
       "source_location": "L1",
-      "community": 0,
+      "community": 2,
       "norm_label": "coverage_html_cb_dd2e7eb5.js",
       "id": "htmlcov_coverage_html_cb_dd2e7eb5_js"
     },
@@ -1178,36 +1628,9 @@
       "file_type": "code",
       "source_file": "src/aethon/__init__.py",
       "source_location": "L1",
-      "community": 21,
+      "community": 11,
       "norm_label": "__init__.py",
       "id": "src_aethon_init_py"
-    },
-    {
-      "label": "client.py",
-      "file_type": "code",
-      "source_file": "src/aethon/redis/client.py",
-      "source_location": "L1",
-      "community": 4,
-      "norm_label": "client.py",
-      "id": "src_aethon_redis_client_py"
-    },
-    {
-      "label": "__init__.py",
-      "file_type": "code",
-      "source_file": "src/aethon/redis/__init__.py",
-      "source_location": "L1",
-      "community": 8,
-      "norm_label": "__init__.py",
-      "id": "src_aethon_redis_init_py"
-    },
-    {
-      "label": "CHANGELOG.md",
-      "file_type": "document",
-      "source_file": "CHANGELOG.md",
-      "source_location": "L1",
-      "community": 5,
-      "norm_label": "changelog.md",
-      "id": "changelog_md"
     }
   ],
   "links": [
@@ -2166,6 +2589,586 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_empty_url_returns_none",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_plain_redis_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_plain_redis_url_decode_responses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_url_returns_master_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_url_with_db_query_param",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L87",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_url_decode_responses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L108",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_malformed_url_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L113",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_garbage_url_raises",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_bad_db_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_bad_port_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L135",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_custom_socket_timeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L145",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_socket_connect_timeout_forwarded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L160",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_socket_connect_timeout_none_omitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_default_timeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L187",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_decoupled_timeouts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L204",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_connect_timeout_in_both",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L224",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L241",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_rediss_tls_falls_through",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L252",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_unix_socket_falls_through",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L268",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_py",
+      "target": "tests_test_redis_from_url_async_test_none_url_returns_none",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_1",
+      "target": "tests_test_redis_from_url_async_py",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_empty_url_returns_none",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_plain_redis_url",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_plain_redis_url_decode_responses",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_57",
+      "target": "tests_test_redis_from_url_async_test_sentinel_url_returns_master_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_url_returns_master_client",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_74",
+      "target": "tests_test_redis_from_url_async_test_sentinel_url_with_db_query_param",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_url_with_db_query_param",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_88",
+      "target": "tests_test_redis_from_url_async_test_sentinel_url_decode_responses",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_url_decode_responses",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L110",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_malformed_url_raises_valueerror",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L115",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_garbage_url_raises",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_119",
+      "target": "tests_test_redis_from_url_async_test_sentinel_bad_db_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_bad_db_raises_valueerror",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_125",
+      "target": "tests_test_redis_from_url_async_test_sentinel_bad_port_raises_valueerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L127",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_bad_port_raises_valueerror",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L136",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_136",
+      "target": "tests_test_redis_from_url_async_test_custom_socket_timeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L139",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_custom_socket_timeout",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_146",
+      "target": "tests_test_redis_from_url_async_test_socket_connect_timeout_forwarded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_socket_connect_timeout_forwarded",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L161",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_161",
+      "target": "tests_test_redis_from_url_async_test_socket_connect_timeout_none_omitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_socket_connect_timeout_none_omitted",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_175",
+      "target": "tests_test_redis_from_url_async_test_sentinel_default_timeout",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L180",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_default_timeout",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L188",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_188",
+      "target": "tests_test_redis_from_url_async_test_sentinel_decoupled_timeouts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L193",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_decoupled_timeouts",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L205",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_205",
+      "target": "tests_test_redis_from_url_async_test_sentinel_connect_timeout_in_both",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L210",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_connect_timeout_in_both",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L225",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_225",
+      "target": "tests_test_redis_from_url_async_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L228",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_sentinel_socket_timeout_ignored_for_plain_redis",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L242",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_242",
+      "target": "tests_test_redis_from_url_async_test_rediss_tls_falls_through",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L245",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_rediss_tls_falls_through",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L253",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_253",
+      "target": "tests_test_redis_from_url_async_test_unix_socket_falls_through",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_unix_socket_falls_through",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L269",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_rationale_269",
+      "target": "tests_test_redis_from_url_async_test_none_url_returns_none",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "tests/test_redis_from_url_async.py",
+      "source_location": "L271",
+      "weight": 1.0,
+      "source": "tests_test_redis_from_url_async_test_none_url_returns_none",
+      "target": "redis_client_redis_from_url_async"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "/Users/concrain/aethon/infra/api/redis/tests/test_integration.py",
       "source_location": "L21",
       "weight": 1.0,
@@ -3023,32 +4026,52 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_file": "src/aethon/redis/client.py",
       "source_location": "L18",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py",
+      "source": "src_aethon_redis_client_py",
       "target": "redis_client_build_sentinel_client"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_file": "src/aethon/redis/client.py",
       "source_location": "L47",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py",
+      "source": "src_aethon_redis_client_py",
       "target": "redis_client_redis_from_url"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "src_aethon_redis_client_py",
+      "target": "redis_client_build_sentinel_client_async",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L171",
+      "weight": 1.0,
+      "source": "src_aethon_redis_client_py",
+      "target": "redis_client_redis_from_url_async",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_file": "src/aethon/redis/client.py",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "redis_client_rationale_1",
-      "target": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py"
+      "source": "src_aethon_redis_client_py",
+      "target": "redis_client_rationale_1"
     },
     {
       "relation": "calls",
@@ -3065,6 +4088,26 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/redis/client.py",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "redis_client_rationale_31",
+      "target": "redis_client_build_sentinel_client",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py",
+      "target": "redis_client_build_sentinel_client"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
       "source_location": "L28",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -3072,14 +4115,24 @@
       "target": "redis_client_rationale_28"
     },
     {
-      "relation": "contains",
+      "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/redis/client.py",
-      "source_location": "L18",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "redis_client_rationale_57",
+      "target": "redis_client_redis_from_url",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
+      "source_location": "L47",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "src_aethon_redis_client_py",
-      "target": "redis_client_build_sentinel_client"
+      "source": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py",
+      "target": "redis_client_redis_from_url"
     },
     {
       "relation": "rationale_for",
@@ -3092,24 +4145,55 @@
       "target": "redis_client_rationale_54"
     },
     {
-      "relation": "contains",
+      "relation": "calls",
+      "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/redis/client.py",
-      "source_location": "L47",
+      "source_location": "L196",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "src_aethon_redis_client_py",
-      "target": "redis_client_redis_from_url"
+      "source": "redis_client_redis_from_url_async",
+      "target": "redis_client_build_sentinel_client_async",
+      "confidence_score": 1.0
     },
     {
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "src/aethon/redis/client.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "redis_client_rationale_152",
+      "target": "redis_client_build_sentinel_client_async",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/client.py",
+      "source_location": "L178",
+      "weight": 1.0,
+      "source": "redis_client_rationale_178",
+      "target": "redis_client_redis_from_url_async",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/src/aethon/redis/client.py",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "src_aethon_redis_client_py",
-      "target": "redis_client_rationale_1"
+      "source": "redis_client_rationale_1",
+      "target": "users_concrain_aethon_infra_api_redis_src_aethon_redis_client_py"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "src/aethon/redis/__init__.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "redis_init_rationale_1",
+      "target": "src_aethon_redis_init_py"
     },
     {
       "relation": "rationale_for",
@@ -3132,24 +4216,34 @@
       "target": "redis_init_rationale_1"
     },
     {
-      "relation": "rationale_for",
+      "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "src/aethon/redis/__init__.py",
+      "source_file": "CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "redis_init_rationale_1",
-      "target": "src_aethon_redis_init_py"
+      "source": "changelog_md",
+      "target": "redis_changelog_changelog"
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
-      "source_location": "L1",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L3",
       "weight": 1.0,
-      "confidence_score": 1.0,
-      "source": "users_concrain_aethon_infra_api_redis_changelog_md",
-      "target": "redis_changelog_changelog"
+      "source": "redis_changelog_changelog",
+      "target": "redis_changelog_unreleased",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "redis_changelog_changelog",
+      "target": "redis_changelog_1_2_0_2026_07_26",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3174,12 +4268,22 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "CHANGELOG.md",
+      "source_file": "/Users/concrain/aethon/infra/api/redis/CHANGELOG.md",
       "source_location": "L1",
       "weight": 1.0,
       "confidence_score": 1.0,
-      "source": "changelog_md",
+      "source": "users_concrain_aethon_infra_api_redis_changelog_md",
       "target": "redis_changelog_changelog"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "redis_changelog_1_2_0_2026_07_26",
+      "target": "redis_changelog_added",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3195,11 +4299,31 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "CHANGELOG.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "redis_changelog_1_1_0_2026_05_30",
+      "target": "redis_changelog_added_16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
       "source_location": "L13",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "redis_changelog_1_1_0_2026_05_30",
       "target": "redis_changelog_changed"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "CHANGELOG.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "redis_changelog_1_0_0_2026_05_10",
+      "target": "redis_changelog_added_31",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -3373,5 +4497,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "34d527e3523bb9e72797f27a3c0cb702dff86baa"
+  "built_at_commit": "3e493742d52811b5f210836dd96fbe0b411fdba5"
 }
