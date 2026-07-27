@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased]
+
+## [1.2.0] — 2026-07-26
+
+### Added
+
+- **Async factory** — `redis_from_url_async()` mirrors `redis_from_url()` for `redis.asyncio` clients. Same URL parsing, error contract, and timeout defaults. Returns `redis.asyncio.Redis` instead of `redis.Redis`. (EPIC-PSI-03)
+- **Async sentinel** — `_build_sentinel_client_async()` handles `redis-sentinel://` scheme with `redis.asyncio.sentinel.Sentinel`. (EPIC-PSI-03)
+- **Async exports** — `redis_from_url_async` added to `__init__.py` `__all__`. (EPIC-PSI-03)
+- **Async test suite** — 20 tests in `test_redis_from_url_async.py` mirroring sync suite. 100% coverage maintained. (EPIC-PSI-03)
+
 ## [1.1.0] — 2026-05-30
 
 ### Added
