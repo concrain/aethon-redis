@@ -1,3 +1,10 @@
+---
+module: infra/sidecar/redis
+type: library
+owner: god-node
+consumers: [infra/sidecar/circuit-breaker, infra/sidecar/heartbeat, infra/sidecar/idempotent-consumer, infra/sidecar/idempotent-producer, infra/sidecar/state-machine, infra/sidecar/stream-consumer]
+---
+
 # aethon-redis
 
 Redis connection factory. Two functions (sync + async), safe defaults, handles both
