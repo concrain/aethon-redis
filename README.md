@@ -190,3 +190,6 @@ Run to refresh: `/graphify` in Claude Code from repo root.
 
 - ADR: extracted per §22 SSOT rule, DEV-207
 - `brain/architecture/SSOT-REGISTRY.md` — canonical homes registry
+
+
+Last verified: 2026-08-08
