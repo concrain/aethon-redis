@@ -23,7 +23,7 @@ fakeredis = {version = ">=2.0", extras = ["lua"]}
 dev = { features = ["dev"], solve-group = "default" }
 
 [feature.dev.tasks]
-test = "pytest tests/ -v --cov=aethon.redis --cov-report=term-missing --cov-fail-under=100"
+test = "pytest tests/ -v --cov=aethon.redis --cov-report=term-missing --cov-report=json --cov-fail-under=100"
 lint = "ruff check src/ tests/"
 lint-fix = "ruff check --fix src/ tests/"
 typecheck = "pyright src"
