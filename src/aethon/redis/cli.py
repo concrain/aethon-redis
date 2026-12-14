@@ -17,7 +17,9 @@ PASSTHROUGH = {
     "hget", "hset", "hgetall", "hdel", "hlen", "hkeys", "hincrby", "hexists", "hmget",
     "sadd", "srem", "smembers", "sismember", "scard",
     "xadd", "xrange", "xrevrange", "xlen", "xread", "xgroup", "xreadgroup", "xack", "xpending", "xinfo",
-    "lpush", "rpush", "lrange", "llen", "ping", "keys", "mget", "info", "dbsize",
+    "lpush", "rpush", "lrange", "llen", "lpop", "rpop", "ping", "keys", "mget", "info", "dbsize",
+    "strlen", "hstrlen", "hsetnx", "setex", "setnx", "pexpire", "pttl", "persist", "rename", "append", "getset",
+    "zadd", "zrange", "zcard", "zrem", "zscore", "smismember", "srandmember", "xdel", "xtrim", "time", "echo", "object",
 }
 COMPOSITE = {"emit", "cas-hash", "dedup", "seen", "delete", "counter", "batch", "scan"}
 USAGE = "usage: aethon-redis [--url URL | --target brain|workflow] COMMAND ARGS...\n  commands: " + " ".join(sorted(PASSTHROUGH | COMPOSITE))

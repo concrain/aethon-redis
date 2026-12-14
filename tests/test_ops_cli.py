@@ -140,5 +140,8 @@ def test_cli_batch(fake_redis_url, capsys, monkeypatch):
     monkeypatch.setattr("sys.stdin", io.StringIO("EXISTS b1\nGET b1\nGET b-missing\n\nEXISTS b1\n"))
     assert main(["--url", fake_redis_url, "batch"]) == 0
     assert capsys.readouterr().out == "1\nx\n\n1\n"
+    monkeypatch.setattr("sys.stdin", io.StringIO("STRLEN b1\nHLEN nohash\n"))
+    assert main(["--url", fake_redis_url, "batch"]) == 0
+    assert capsys.readouterr().out == "1\n0\n"
     monkeypatch.setattr("sys.stdin", io.StringIO("EVAL x\n"))
     assert main(["--url", fake_redis_url, "batch"]) == 1
