@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.3.1] — 2026-12-14
+
 ### Fixed
 
 - `batch` accepts STRLEN, HSTRLEN and the other read commands the brain index verifier sends.
