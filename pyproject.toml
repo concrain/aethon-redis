@@ -5,18 +5,21 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "aethon-redis"
 version = "1.2.0"
-description = "Shared Redis client factory — handles redis:// and redis-sentinel:// schemes"
+description = "Redis client factory and the atomic state operations; `aethon-redis` is the CLI the brain calls"
 requires-python = "==3.13.*"
 dependencies = [
     "redis>=7.0,<8",
 ]
+
+[project.scripts]
+aethon-redis = "aethon.redis.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 namespaces = true
 
 [tool.setuptools.package-data]
-"aethon.redis" = ["py.typed"]
+"aethon.redis" = ["py.typed", "lua/*.lua"]
 
 [tool.ruff]
 line-length = 100

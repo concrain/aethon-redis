@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Added
+
+- `aethon.redis.ops`: emit, cas_hash_field, dedup, seen, delete, counter; the Lua lives in the package.
+- `aethon-redis` CLI: passthrough commands, the composite operations, `batch`, `scan`; `--target brain|workflow`.
+
 ## [1.2.0] — 2026-07-26
 
 ### Added

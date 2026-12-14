@@ -17,7 +17,7 @@ pytest-cov = "==7.1.0"
 pytest-timeout = ">=2.0"
 ruff = "==0.15.12"
 pyright = "==1.1.409"
-fakeredis = {version = ">=2.0", extras = ["lua"]}
+fakeredis = {version = ">=2.39", extras = ["lua"]}
 
 [environments]
 dev = { features = ["dev"], solve-group = "default" }
