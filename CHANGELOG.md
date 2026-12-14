@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.3.0] — 2026-12-14
+
 ### Added
 
 - `aethon.redis.ops`: emit, cas_hash_field, dedup, seen, delete, counter; the Lua lives in the package.
