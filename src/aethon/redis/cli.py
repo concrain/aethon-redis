@@ -110,6 +110,8 @@ def render(v: Any) -> str:
         return "1" if v else "0"
     if isinstance(v, dict):
         return "\n".join(f"{k}\n{val}" for k, val in v.items())
+    if isinstance(v, (set, frozenset)):
+        return "\n".join(render(x) for x in sorted(v))
     if isinstance(v, (list, tuple)):
         return "\n".join(render(x) for x in v)
     return str(v)
