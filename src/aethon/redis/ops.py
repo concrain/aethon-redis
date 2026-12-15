@@ -23,8 +23,10 @@ def _run(r: Redis, lua: str, keys: list[str], args: list) -> Any:  # script_load
     return r.evalsha(_SHA[k], len(keys), *keys, *args)
 
 
-def emit(r: Redis, hash_key: str, stream_key: str, fields: dict[str, str], event: dict[str, str], lookup: list[str] | None = None) -> str:
+def emit(r: Redis, hash_key: str, stream_key: str, fields: dict[str, str], event: dict[str, str], lookup: list[str] | None = None, index: list[tuple[str, str]] | None = None) -> str:
     argv: list[str] = [x for kv in fields.items() for x in kv]
+    if index:
+        argv += ["__INDEX__", *[x for kv in index for x in kv]]
     if lookup:
         argv += ["__LOOKUP__", *lookup]
     argv += ["__XADD__", *[x for kv in event.items() for x in kv]]

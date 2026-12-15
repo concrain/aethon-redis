@@ -1,8 +1,11 @@
 local lookup_idx = 0
+local index_idx = 0
 local xadd_idx = 0
 for i = 1, #ARGV do
     if ARGV[i] == "__LOOKUP__" then
         lookup_idx = i
+    elseif ARGV[i] == "__INDEX__" then
+        index_idx = i
     elseif ARGV[i] == "__XADD__" then
         xadd_idx = i
         break
@@ -11,7 +14,9 @@ end
 if xadd_idx == 0 then
     return redis.error_reply("MISSING_SENTINEL: expected __XADD__ separator in ARGV")
 end
-local hset_end = (lookup_idx > 0) and (lookup_idx - 1) or (xadd_idx - 1)
+local hset_end = xadd_idx - 1
+if lookup_idx > 0 and lookup_idx - 1 < hset_end then hset_end = lookup_idx - 1 end
+if index_idx > 0 and index_idx - 1 < hset_end then hset_end = index_idx - 1 end
 if hset_end > 0 and hset_end % 2 ~= 0 then
     return redis.error_reply("SENTINEL_COLLISION: HSET region has odd entry count (" .. hset_end .. ")")
 end
@@ -21,6 +26,13 @@ end
 local xadd_args = {}
 for i = xadd_idx + 1, #ARGV do
     xadd_args[#xadd_args + 1] = ARGV[i]
+end
+if index_idx > 0 then
+    local i = index_idx + 1
+    while i < xadd_idx and ARGV[i] ~= "__LOOKUP__" do
+        redis.call("SADD", ARGV[i], ARGV[i + 1])
+        i = i + 2
+    end
 end
 if lookup_idx > 0 then
     for i = lookup_idx + 1, xadd_idx - 1 do

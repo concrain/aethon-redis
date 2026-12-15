@@ -111,6 +111,17 @@ def test_emit_b64_values(fake_redis_url, capsys):
     assert capsys.readouterr().out.strip().splitlines()[-1] == '{"a": 1}'
 
 
+def test_emit_index(fake_redis_url, capsys):
+    assert main(["--url", fake_redis_url, "emit", "initiative:x:meta", "initiative:stream", "status", "planning",
+                 "--index", "initiative:_index", "x", "initiative:x:phases", "p1", "--lookup", "status", "--", "initiative", "x"]) == 0
+    main(["--url", fake_redis_url, "SISMEMBER", "initiative:_index", "x"])
+    assert capsys.readouterr().out.strip().splitlines()[-1] == "1"
+    main(["--url", fake_redis_url, "SISMEMBER", "initiative:x:phases", "p1"])
+    assert capsys.readouterr().out.strip().splitlines()[-1] == "1"
+    main(["--url", fake_redis_url, "HGET", "initiative:x:meta", "status"])
+    assert capsys.readouterr().out.strip().splitlines()[-1] == "planning"
+
+
 def test_cli_scan_and_raw(fake_redis_url, capsys):
     main(["--url", fake_redis_url, "SET", "scan:a", "1"])
     main(["--url", fake_redis_url, "SET", "scan:b", "1"])

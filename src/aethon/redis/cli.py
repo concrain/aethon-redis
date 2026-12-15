@@ -65,18 +65,22 @@ def composite(r, cmd: str, args: list[str]) -> tuple[Any, int]:
         return [render(x) for x in batch(r, sys.stdin.read().splitlines())], 0
     if cmd == "emit":
         hash_key, stream_key, *rest = args
-        fields, lookup, event, mode = {}, [], {}, "fields"
+        fields, lookup, index, event, mode = {}, [], [], {}, "fields"
         it = iter(rest)
         for a in it:
             if a == "--lookup":
                 mode = "lookup"
+            elif a == "--index":
+                mode = "index"
             elif a == "--":
                 mode = "event"
             elif mode == "lookup":
                 lookup.append(a)
+            elif mode == "index":
+                index.append((a, next(it)))
             else:
                 (fields if mode == "fields" else event)[a] = value(next(it))
-        return ops.emit(r, hash_key, stream_key, fields, event, lookup), 0
+        return ops.emit(r, hash_key, stream_key, fields, event, lookup, index), 0
     if cmd == "cas-hash":
         out = ops.cas_hash_field(r, *args[:4])
         return out, {"OK": 0, "FIELD_ABSENT": 3}.get(out, 2)
