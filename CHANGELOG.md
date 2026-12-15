@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.4.1] — 2026-12-15
+
+sets render one member per line
+
+
 ## [1.4.0] — 2026-12-15
 
 phase 5: emit keeps the index sets (--index)
