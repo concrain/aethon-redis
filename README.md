@@ -5,7 +5,7 @@ owner: god-node
 depends: []
 consumers: [infra/sidecar/circuit-breaker, infra/sidecar/heartbeat, infra/sidecar/idempotent-consumer, infra/sidecar/idempotent-producer, infra/sidecar/state-machine, infra/sidecar/stream-consumer]
 related: [brain:rule:brain-redis-hard-dependency, brain:rule:test-coverage-gates]
-last-verified: 2026-12-15T16:55:47Z
+last-verified: 2026-12-15T16:55:50Z
 ---
 
 # aethon-redis

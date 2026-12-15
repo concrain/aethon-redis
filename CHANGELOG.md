@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.4.0] — 2026-12-15
+
+phase 5: emit keeps the index sets (--index)
+
+
 ## [1.3.1] — 2026-12-14
 
 ### Fixed
