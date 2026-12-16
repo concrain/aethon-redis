@@ -1,5 +1,7 @@
 """ops and the CLI against the fake server."""
 
+import re
+
 import pytest
 
 from aethon.redis import ops
@@ -19,7 +21,8 @@ def test_emit_hset_lookup_xadd(r):
     assert "-" in entry
     assert r.hget("h", "status") == "built"
     ((_, fields),) = r.xrange("s")
-    assert fields == {"event": "done", "status": "built"}
+    assert {k: fields[k] for k in ("event", "status")} == {"event": "done", "status": "built"}
+    assert re.fullmatch(r"[0-9a-f]{32}", fields["trace_id"]) and fields["traceparent"] == f"00-{fields['trace_id']}-{fields['traceparent'][36:52]}-01"
 
 
 def test_emit_lookup_missing_is_an_error(r):
