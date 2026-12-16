@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import secrets
 from importlib.resources import files
 from typing import Any
 
@@ -23,7 +24,15 @@ def _run(r: Redis, lua: str, keys: list[str], args: list) -> Any:  # script_load
     return r.evalsha(_SHA[k], len(keys), *keys, *args)
 
 
+def with_trace(event: dict[str, str]) -> dict[str, str]:  # trace_id (32 hex) and a W3C traceparent on every event, minted here when no span published it
+    e = dict(event)
+    e.setdefault("trace_id", secrets.token_hex(16))
+    e.setdefault("traceparent", f"00-{e['trace_id']}-{secrets.token_hex(8)}-01")
+    return e
+
+
 def emit(r: Redis, hash_key: str, stream_key: str, fields: dict[str, str], event: dict[str, str], lookup: list[str] | None = None, index: list[tuple[str, str]] | None = None) -> str:
+    event = with_trace(event)
     argv: list[str] = [x for kv in fields.items() for x in kv]
     if index:
         argv += ["__INDEX__", *[x for kv in index for x in kv]]
