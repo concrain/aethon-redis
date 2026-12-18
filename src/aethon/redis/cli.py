@@ -21,7 +21,7 @@ PASSTHROUGH = {
     "strlen", "hstrlen", "hsetnx", "setex", "setnx", "pexpire", "pttl", "persist", "rename", "append", "getset",
     "zadd", "zrange", "zcard", "zrem", "zscore", "smismember", "srandmember", "xdel", "xtrim", "time", "echo", "object",
 }
-COMPOSITE = {"emit", "cas-hash", "dedup", "seen", "delete", "counter", "batch", "scan"}
+COMPOSITE = {"emit", "cas-hash", "dedup", "delete", "counter", "batch", "scan"}
 USAGE = "usage: aethon-redis [--url URL | --target brain|workflow] COMMAND ARGS...\n  commands: " + " ".join(sorted(PASSTHROUGH | COMPOSITE))
 
 
@@ -87,8 +87,6 @@ def composite(r, cmd: str, args: list[str]) -> tuple[Any, int]:
     if cmd == "dedup":
         new = ops.dedup(r, args[0], int(args[1]) if len(args) > 1 else 86400)
         return ("NEW" if new else "DUPLICATE"), (0 if new else 2)
-    if cmd == "seen":
-        return ops.seen(r, args[0], args[1:]), 0
     if cmd == "delete":
         return ops.delete(r, args), 0
     if cmd == "counter":

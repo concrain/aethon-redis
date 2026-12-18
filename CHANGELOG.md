@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased]
+## [1.6.0]
+
+`seen` leaves the package: it is a pipe of `SADD` per member and one `EXPIRE`, done by the brain's bridge over `redis-cli` (rules/redis-client-by-caller-shape.md); the Lua file goes with it.
 
 ## [1.4.1] — 2026-12-15
 

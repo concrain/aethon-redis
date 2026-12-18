@@ -13,7 +13,7 @@ def _lua(name: str) -> str:
     return files("aethon.redis.lua").joinpath(f"{name}.lua").read_text()
 
 
-EMIT, CAS_HASH_FIELD, DEDUP, SEEN = (_lua(n) for n in ("emit", "cas_hash_field", "dedup", "seen"))
+EMIT, CAS_HASH_FIELD, DEDUP = (_lua(n) for n in ("emit", "cas_hash_field", "dedup"))
 _SHA: dict[tuple[int, str], str] = {}
 
 
@@ -48,10 +48,6 @@ def cas_hash_field(r: Redis, key: str, field: str, expected: str, new: str) -> s
 
 def dedup(r: Redis, key: str, ttl: int = 86400) -> bool:
     return int(_run(r, DEDUP, [key], [ttl])) == 1
-
-
-def seen(r: Redis, set_key: str, ids: list[str]) -> list[str]:
-    return [_s(x) for x in _run(r, SEEN, [set_key], ids)]
 
 
 def delete(r: Redis, keys: list[str]) -> int:

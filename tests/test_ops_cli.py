@@ -43,12 +43,6 @@ def test_dedup(r):
     assert 0 < r.ttl("d") <= 10
 
 
-def test_seen(r):
-    assert ops.seen(r, "seen", ["a", "b"]) == ["a", "b"]
-    assert ops.seen(r, "seen", ["b", "c"]) == ["c"]
-    assert r.ttl("seen") > 0
-
-
 def test_delete_and_counter(r):
     r.set("a", 1)
     r.set("b", 1)
@@ -84,8 +78,6 @@ def test_cli_composite_exit_codes(fake_redis_url, capsys):
     assert main(["--url", fake_redis_url, "cas-hash", "h", "f", "a", "b"]) == 0
     assert main(["--url", fake_redis_url, "cas-hash", "h", "f", "a", "c"]) == 2
     assert main(["--url", fake_redis_url, "emit", "h2", "s2", "status", "ok", "--lookup", "status", "--", "event", "e"]) == 0
-    assert main(["--url", fake_redis_url, "seen", "set", "x", "y"]) == 0
-    assert capsys.readouterr().out.strip().splitlines()[-2:] == ["x", "y"]
     assert main(["--url", fake_redis_url, "counter", "h", "hits", "2"]) == 0
     assert main(["--url", fake_redis_url, "delete", "h", "h2"]) == 0
 
