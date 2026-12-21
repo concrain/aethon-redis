@@ -9,6 +9,8 @@ python = "3.13.*"
 [pypi-dependencies]
 aethon-redis = { path = ".", editable = true }
 redis = "==7.4.0"
+build = "==1.5.0"
+twine = "==6.2.0"
 
 [feature.dev.pypi-dependencies]
 pytest = "==9.0.3"
