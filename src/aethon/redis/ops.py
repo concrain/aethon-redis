@@ -1,4 +1,4 @@
-"""Atomic state operations on Redis; the Lua lives here and nowhere else."""
+"""Atomic state operations on Redis; the Lua lives here and nowhere else. `emit` is the one door of initiative:stream: every event is validated against its schema (infra/sidecar/schemas/<event_type>/v1, AETHON_SCHEMAS_DIR) before the Lua runs."""
 
 from __future__ import annotations
 
@@ -6,6 +6,7 @@ import secrets
 from importlib.resources import files
 from typing import Any
 
+from aethon_schema_validator import validate_by_name
 from redis import Redis
 
 
@@ -31,8 +32,22 @@ def with_trace(event: dict[str, str]) -> dict[str, str]:  # trace_id (32 hex) an
     return e
 
 
+class EventRejected(ValueError):  # an event that is not what its schema says; nothing was written
+    pass
+
+
+def validate_event(event: dict[str, str]) -> dict[str, str]:  # the event's own schema, named by its event_type; a missing name or a failing field is refused before any write
+    name = event.get("event_type", "")
+    if not name:
+        raise EventRejected("event has no event_type")
+    result = validate_by_name(event, name, "v1")
+    if not result.valid:
+        raise EventRejected(f"{name}: " + "; ".join(result.errors))
+    return event
+
+
 def emit(r: Redis, hash_key: str, stream_key: str, fields: dict[str, str], event: dict[str, str], lookup: list[str] | None = None, index: list[tuple[str, str]] | None = None) -> str:
-    event = with_trace(event)
+    event = validate_event(with_trace(event))
     argv: list[str] = [x for kv in fields.items() for x in kv]
     if index:
         argv += ["__INDEX__", *[x for kv in index for x in kv]]

@@ -8,6 +8,7 @@ python = "3.13.*"
 
 [pypi-dependencies]
 aethon-redis = { path = ".", editable = true }
+aethon-schema-validator = { path = "../schema-validator", editable = true }
 redis = "==7.4.0"
 build = "==1.5.0"
 twine = "==6.2.0"

@@ -9,6 +9,7 @@ description = "Redis client factory and the atomic state operations; `aethon-red
 requires-python = "==3.13.*"
 dependencies = [
     "redis>=7.0,<8",
+    "aethon-schema-validator",
 ]
 
 [project.scripts]

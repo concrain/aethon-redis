@@ -1,5 +1,6 @@
 """ops and the CLI against the fake server."""
 
+import os
 import re
 
 import pytest
@@ -7,6 +8,15 @@ import pytest
 from aethon.redis import ops
 from aethon.redis.cli import main, render
 from aethon.redis.client import redis_from_url
+
+
+SCHEMAS = os.path.join(os.path.dirname(__file__), "..", "..", "schemas")
+PUSHED = {"event_type": "pushed", "repo": "g/r", "ref": "main", "sha": "abc", "source": "ship", "initiative": ""}
+
+
+@pytest.fixture(autouse=True)
+def _schemas(monkeypatch):
+    monkeypatch.setenv("AETHON_SCHEMAS_DIR", SCHEMAS)
 
 
 @pytest.fixture()
@@ -17,17 +27,27 @@ def r(fake_redis_url):
 
 
 def test_emit_hset_lookup_xadd(r):
-    entry = ops.emit(r, "h", "s", {"status": "built"}, {"event": "done"}, lookup=["status"])
+    entry = ops.emit(r, "h", "s", {"status": "built"}, dict(PUSHED), lookup=["status"])
     assert "-" in entry
     assert r.hget("h", "status") == "built"
     ((_, fields),) = r.xrange("s")
-    assert {k: fields[k] for k in ("event", "status")} == {"event": "done", "status": "built"}
+    assert {k: fields[k] for k in ("event_type", "status")} == {"event_type": "pushed", "status": "built"}
     assert re.fullmatch(r"[0-9a-f]{32}", fields["trace_id"]) and fields["traceparent"] == f"00-{fields['trace_id']}-{fields['traceparent'][36:52]}-01"
 
 
 def test_emit_lookup_missing_is_an_error(r):
     with pytest.raises(Exception, match="LOOKUP_EMPTY"):
-        ops.emit(r, "h", "s", {}, {"event": "x"}, lookup=["absent"])
+        ops.emit(r, "h", "s", {}, dict(PUSHED), lookup=["absent"])
+
+
+def test_emit_refuses_an_event_its_schema_rejects(r):
+    with pytest.raises(ops.EventRejected, match="pushed: .*sha"):
+        ops.emit(r, "h", "s", {"status": "x"}, {"event_type": "pushed", "repo": "g/r", "ref": "main", "source": "ship", "initiative": ""})
+    with pytest.raises(ops.EventRejected, match="no event_type"):
+        ops.emit(r, "h", "s", {}, {"repo": "g/r"})
+    with pytest.raises(ops.EventRejected, match="Additional properties"):
+        ops.emit(r, "h", "s", {}, dict(PUSHED, new_status="merged"))
+    assert r.exists("h") == 0 and r.xlen("s") == 0
 
 
 def test_cas_hash_field(r):
@@ -77,7 +97,7 @@ def test_cli_composite_exit_codes(fake_redis_url, capsys):
     main(["--url", fake_redis_url, "HSET", "h", "f", "a"])
     assert main(["--url", fake_redis_url, "cas-hash", "h", "f", "a", "b"]) == 0
     assert main(["--url", fake_redis_url, "cas-hash", "h", "f", "a", "c"]) == 2
-    assert main(["--url", fake_redis_url, "emit", "h2", "s2", "status", "ok", "--lookup", "status", "--", "event", "e"]) == 0
+    assert main(["--url", fake_redis_url, "emit", "h2", "s2", "status", "ok", "--lookup", "status", "--", "event_type", "pushed", "repo", "g/r", "ref", "main", "sha", "abc", "source", "ship", "initiative", ""]) == 0
     assert main(["--url", fake_redis_url, "counter", "h", "hits", "2"]) == 0
     assert main(["--url", fake_redis_url, "delete", "h", "h2"]) == 0
 
@@ -101,14 +121,16 @@ def test_cli_errors(fake_redis_url, capsys, monkeypatch):
 def test_emit_b64_values(fake_redis_url, capsys):
     import base64
     enc = "b64:" + base64.b64encode(b'{"a": 1}').decode()
-    assert main(["--url", fake_redis_url, "emit", "hb", "sb", "payload", enc, "--", "event", enc]) == 0
+    assert main(["--url", fake_redis_url, "emit", "hb", "sb", "payload", enc, "--", "event_type", "test_failed", "repo", "g/r", "detail", enc, "source", "nightly", "initiative", ""]) == 0
+    main(["--url", fake_redis_url, "XRANGE", "sb", "-", "+"])
+    assert '{"a": 1}' in capsys.readouterr().out
     main(["--url", fake_redis_url, "HGET", "hb", "payload"])
     assert capsys.readouterr().out.strip().splitlines()[-1] == '{"a": 1}'
 
 
 def test_emit_index(fake_redis_url, capsys):
     assert main(["--url", fake_redis_url, "emit", "initiative:x:meta", "initiative:stream", "status", "planning",
-                 "--index", "initiative:_index", "x", "initiative:x:phases", "p1", "--lookup", "status", "--", "initiative", "x"]) == 0
+                 "--index", "initiative:_index", "x", "initiative:x:phases", "p1", "--lookup", "status", "--", "event_type", "initiative_planned", "initiative", "x", "total_phases", "3", "source", "initiative-plan"]) == 0
     main(["--url", fake_redis_url, "SMEMBERS", "initiative:_index"])
     assert capsys.readouterr().out.strip().splitlines()[-1] == "x"
     main(["--url", fake_redis_url, "SISMEMBER", "initiative:x:phases", "p1"])
