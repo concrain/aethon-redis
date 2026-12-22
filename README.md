@@ -115,6 +115,10 @@ flowchart TD
 
 ---
 
+## The door: `aethon.redis.ops.emit`
+
+`emit(r, hash_key, stream_key, fields, event)` is the one write path of `initiative:stream` (CLI: `aethon-redis emit`). It validates the event against `$AETHON_SCHEMAS_DIR/<event_type>/v1/schema.json`, then steps the aggregate's machine: `$AETHON_SCHEMAS_DIR/machines/<phase|initiative>/v1/machine.yaml`, rendered by the brain from its `state/machines` tables, the first state the initial one; a phase event carries `phase_id`, an initiative event does not; `phase_proposed` births the phase at `proposed`. One Lua then writes `status` and the hash fields and XADDs the row, only if `status` still equals what the door read (`STALE_STATUS`: one re-read, then the error reaches the caller). An event with no row in its machine is `EventRejected` and nothing is written. The caller's own `status` field is ignored: the table decides.
+
 ## URL schemes
 
 | Scheme | Example | Behaviour |

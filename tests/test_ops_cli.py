@@ -1,9 +1,11 @@
 """ops and the CLI against the fake server."""
 
+import json
 import os
 import re
 
 import pytest
+from redis import ResponseError
 
 from aethon.redis import ops
 from aethon.redis.cli import main, render
@@ -48,6 +50,72 @@ def test_emit_refuses_an_event_its_schema_rejects(r):
     with pytest.raises(ops.EventRejected, match="Additional properties"):
         ops.emit(r, "h", "s", {}, dict(PUSHED, new_status="merged"))
     assert r.exists("h") == 0 and r.xlen("s") == 0
+
+
+def ex(name, **over):  # the schema home's example, fields overridden; an optional field is left out with None
+    with open(os.path.join(SCHEMAS, name, "v1", "example.json")) as f:
+        return {k: v for k, v in dict(json.load(f), **over).items() if v is not None}
+
+
+def test_emit_steps_the_phase_machine(r):
+    ops.emit(r, "p", "s", {}, ex("phase_proposed"))
+    assert r.hget("p", "status") == "proposed"
+    ops.emit(r, "p", "s", {"owner": "x"}, ex("review_started"))
+    assert r.hgetall("p") == {"status": "reviewing", "owner": "x"}
+    ops.emit(r, "p", "s", {"status": "whatever the caller said"}, ex("build_started"))
+    assert r.hget("p", "status") == "building"
+    ops.emit(r, "p", "s", {}, ex("gate_passed"))
+    assert r.hget("p", "status") == "complete" and r.xlen("s") == 4
+
+
+def test_emit_refuses_an_event_the_machine_has_no_row_for(r):
+    ops.emit(r, "p", "s", {}, ex("phase_proposed"))
+    with pytest.raises(ops.EventRejected, match="deployed from proposed: no row in the phase machine"):
+        ops.emit(r, "p", "s", {}, ex("deployed"))
+    assert r.hget("p", "status") == "proposed" and r.xlen("s") == 1
+    ops.emit(r, "p", "s", {}, ex("phase_proposed"))
+    assert r.hget("p", "status") == "proposed" and r.xlen("s") == 2
+
+
+def test_emit_steps_the_initiative_machine(r):
+    ops.emit(r, "i", "s", {}, ex("initiative_planned"))
+    assert r.hget("i", "status") == "planning"
+    ops.emit(r, "i", "s", {}, ex("initiative_build_started"))
+    ops.emit(r, "i", "s", {}, ex("initiative_closed", all_phases_complete="false"))
+    assert r.hget("i", "status") == "partial"
+
+
+def test_emit_owner_by_phase_id_and_no_machine(r):
+    ops.emit(r, "i", "s", {}, ex("initiative_planned"))
+    ops.emit(r, "i", "s", {}, ex("workflow_paused", phase_id=None))
+    assert r.hget("i", "status") == "paused"
+    ops.emit(r, "p", "s", {}, ex("phase_proposed"))
+    ops.emit(r, "p", "s", {}, ex("build_started"))
+    ops.emit(r, "p", "s", {}, ex("workflow_paused", phase_id="1"))
+    assert r.hget("p", "status") == "paused"
+    ops.emit(r, "g", "s", {"status": "DRIFT"}, ex("merged", phase_id=None))
+    assert r.hget("g", "status") == "DRIFT"
+    assert ops.machine_for(ex("pushed")) is None
+
+
+def test_emit_rereads_a_status_that_moved(r, monkeypatch):
+    ops.emit(r, "p", "s", {}, ex("phase_proposed"))
+    real = ops.step
+    calls = []
+
+    def racing(rr, h, e):
+        calls.append(1)
+        out = real(rr, h, e)
+        if len(calls) == 1:
+            rr.hset(h, "status", "reviewing")
+        return out
+
+    monkeypatch.setattr(ops, "step", racing)
+    ops.emit(r, "p", "s", {}, ex("build_started"))
+    assert r.hget("p", "status") == "building" and len(calls) == 2
+    monkeypatch.setattr(ops, "step", lambda rr, h, e: ("never", "building"))
+    with pytest.raises(ResponseError, match="STALE_STATUS"):
+        ops.emit(r, "p", "s", {}, ex("build_started"))
 
 
 def test_cas_hash_field(r):

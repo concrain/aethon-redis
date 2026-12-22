@@ -1,13 +1,17 @@
-"""Atomic state operations on Redis; the Lua lives here and nowhere else. `emit` is the one door of initiative:stream: every event is validated against its schema (infra/sidecar/schemas/<event_type>/v1, AETHON_SCHEMAS_DIR) before the Lua runs."""
+"""Atomic state operations on Redis; the Lua lives here and nowhere else. `emit` is the one door of initiative:stream: every event is validated against its schema (infra/sidecar/schemas/<event_type>/v1, AETHON_SCHEMAS_DIR) and steps its aggregate's machine (schemas/machines/<name>/v1/machine.yaml, the first state the initial one) before the Lua writes status and the row under one CAS."""
 
 from __future__ import annotations
 
+import os
 import secrets
 from importlib.resources import files
+from pathlib import Path
 from typing import Any
 
+import yaml
 from aethon_schema_validator import validate_by_name
-from redis import Redis
+from aethon_state_machine import StateMachineEngine
+from redis import Redis, ResponseError
 
 
 def _lua(name: str) -> str:
@@ -32,8 +36,49 @@ def with_trace(event: dict[str, str]) -> dict[str, str]:  # trace_id (32 hex) an
     return e
 
 
-class EventRejected(ValueError):  # an event that is not what its schema says; nothing was written
+class EventRejected(ValueError):  # an event that is not what its schema says, or one its machine has no row for; nothing was written
     pass
+
+
+MACHINES = ("phase", "initiative")
+BIRTHS = {"phase_proposed": "phase"}  # an event that creates its aggregate in the machine's first state and steps nothing
+_MACHINES: dict[Path, tuple[StateMachineEngine, str, frozenset[str]]] = {}
+
+
+def machine(name: str) -> tuple[StateMachineEngine, str, frozenset[str]]:  # the engine, its first state, its triggers; loaded once per rendered file
+    path = Path(os.environ["AETHON_SCHEMAS_DIR"]) / "machines" / name / "v1" / "machine.yaml"
+    if path not in _MACHINES:
+        table = yaml.safe_load(path.read_text())
+        _MACHINES[path] = (StateMachineEngine.from_dict(table), table["states"][0], frozenset(row["trigger"] for row in table["transitions"]))
+    return _MACHINES[path]
+
+
+def machine_for(event: dict[str, str]) -> str | None:  # the machine whose table names the event; a phase event carries phase_id, an initiative event does not
+    name = event["event_type"]
+    if name in BIRTHS:
+        return BIRTHS[name]
+    owners = [m for m in MACHINES if name in machine(m)[2]]
+    if "phase" in owners and not event.get("phase_id"):
+        owners.remove("phase")
+    return owners[0] if owners else None
+
+
+def _ctx(event: dict[str, str]) -> dict[str, Any]:
+    return {k: {"true": True, "false": False}.get(v, v) for k, v in event.items()}
+
+
+def step(r: Redis, hash_key: str, event: dict[str, str]) -> tuple[str | None, str | None]:  # (the status read, the status to write); (None, None) when no machine owns the event
+    owner = machine_for(event)
+    if owner is None:
+        return None, None
+    engine, first, _ = machine(owner)
+    current = _s(r.hget(hash_key, "status"))
+    if event["event_type"] in BIRTHS:
+        return current, current or first
+    result = engine.transition(current or first, event["event_type"], _ctx(event))
+    if result.action == "NoOp":
+        raise EventRejected(f"{event['event_type']} from {current or first}: no row in the {owner} machine")
+    return current, result.next_state
 
 
 def validate_event(event: dict[str, str]) -> dict[str, str]:  # the event's own schema, named by its event_type; a missing name or a failing field is refused before any write
@@ -48,13 +93,22 @@ def validate_event(event: dict[str, str]) -> dict[str, str]:  # the event's own 
 
 def emit(r: Redis, hash_key: str, stream_key: str, fields: dict[str, str], event: dict[str, str], lookup: list[str] | None = None, index: list[tuple[str, str]] | None = None) -> str:
     event = validate_event(with_trace(event))
-    argv: list[str] = [x for kv in fields.items() for x in kv]
-    if index:
-        argv += ["__INDEX__", *[x for kv in index for x in kv]]
-    if lookup:
-        argv += ["__LOOKUP__", *lookup]
-    argv += ["__XADD__", *[x for kv in event.items() for x in kv]]
-    return _s(_run(r, EMIT, [hash_key, stream_key], argv))
+    for attempt in (1, 2):  # the Lua refuses a status that moved between the read and the write; one re-read, then the caller hears it
+        expected, dest = step(r, hash_key, event)
+        hset = dict(fields, status=dest) if dest is not None else dict(fields)
+        argv: list[str] = [x for kv in hset.items() for x in kv]
+        if dest is not None:
+            argv += ["__EXPECT__", expected or ""]
+        if index:
+            argv += ["__INDEX__", *[x for kv in index for x in kv]]
+        if lookup:
+            argv += ["__LOOKUP__", *lookup]
+        argv += ["__XADD__", *[x for kv in event.items() for x in kv]]
+        try:
+            return _s(_run(r, EMIT, [hash_key, stream_key], argv))
+        except ResponseError as e:
+            if "STALE_STATUS" not in str(e) or attempt == 2:
+                raise
 
 
 def cas_hash_field(r: Redis, key: str, field: str, expected: str, new: str) -> str:
