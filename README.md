@@ -18,7 +18,7 @@ plain Redis and Sentinel URLs. Tier 1 — every service that touches Redis impor
 ## Local development
 
 ```bash
-git clone https://gitlab.com/concrain-system/aethon/infra/sidecar/redis.git
+git clone https://github.com/concrain/aethon-redis.git
 cd redis
 pixi install -e dev
 pixi run -e dev test       # 48 tests, 100% coverage
@@ -198,3 +198,7 @@ Run to refresh: `/graphify` in Claude Code from repo root.
 
 
 Last verified: 2026-08-24
+
+## License
+
+MIT. See [LICENSE](LICENSE).
